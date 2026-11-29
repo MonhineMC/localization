@@ -1,0 +1,158 @@
+{
+  "BEST_PLAYER": {
+    "HOLOGRAM": {
+      "TITLE": {
+        "ru": "$PALETTE_VALUE$<b>Лучший игрок",
+        "en": "$PALETTE_VALUE$<b>Best player",
+        "ua": "$PALETTE_VALUE$<b>Найкращий гравець"
+      },
+      "NOBODY": {
+        "ru": "$PALETTE_SECONDARY$<i>(свободно)",
+        "en": "$PALETTE_SECONDARY$<i>(vacant)",
+        "ua": "$PALETTE_SECONDARY$<i>(вільно)"
+      },
+      "CLICK": {
+        "ru": "$PALETTE_ACCENT$Нажмите, чтобы открыть меню",
+        "en": "$PALETTE_ACCENT$Click to open the menu",
+        "ua": "$PALETTE_ACCENT$Натисніть, щоб відкрити меню"
+      }
+    },
+    "MENU": {
+      "TITLE": {
+        "ru": "Лучший игрок",
+        "en": "Best player",
+        "ua": "Найкращий гравець"
+      },
+      "CURRENT": {
+        "ru": "$PALETTE_VALUE$Лучший игрок",
+        "en": "$PALETTE_VALUE$Best player",
+        "ua": "$PALETTE_VALUE$Найкращий гравець"
+      },
+      "CURRENT_LORE": {
+        "ru": [
+          "",
+          "$PALETTE_MAIN$Игрок %s $PALETTE_MAIN$— почётный игрок",
+          "$PALETTE_MAIN$нашего проекта. Статус можно",
+          "$PALETTE_MAIN$перекупить за монеты, способы ниже.",
+          "",
+          "$PALETTE_SECONDARY$Статус истекает через:",
+          " $PALETTE_VALUE$%s"
+        ],
+        "en": [
+          "",
+          "$PALETTE_MAIN$Player %s $PALETTE_MAIN$is the honored",
+          "$PALETTE_MAIN$player of our project. The status can",
+          "$PALETTE_MAIN$be bought out for coins, see below.",
+          "",
+          "$PALETTE_SECONDARY$The status expires in:",
+          " $PALETTE_VALUE$%s"
+        ],
+        "ua": [
+          "",
+          "$PALETTE_MAIN$Гравець %s $PALETTE_MAIN$— почесний гравець",
+          "$PALETTE_MAIN$нашого проєкту. Статус можна",
+          "$PALETTE_MAIN$перекупити за монети, способи нижче.",
+          "",
+          "$PALETTE_SECONDARY$Статус спливає через:",
+          " $PALETTE_VALUE$%s"
+        ]
+      },
+      "NOBODY": {
+        "ru": "$PALETTE_ERROR$Статус свободен",
+        "en": "$PALETTE_ERROR$The status is vacant",
+        "ua": "$PALETTE_ERROR$Статус вільний"
+      },
+      "NOBODY_LORE": {
+        "ru": [
+          "",
+          "$PALETTE_MAIN$Статус лучшего игрока ещё никто",
+          "$PALETTE_MAIN$не выкупил. Станьте первым!"
+        ],
+        "en": [
+          "",
+          "$PALETTE_MAIN$Nobody has bought the best player",
+          "$PALETTE_MAIN$status yet. Be the first!"
+        ],
+        "ua": [
+          "",
+          "$PALETTE_MAIN$Статус найкращого гравця ще ніхто",
+          "$PALETTE_MAIN$не викупив. Станьте першим!"
+        ]
+      },
+      "BUY": {
+        "ru": "$PALETTE_VALUE$Перекупить статус $PALETTE_ACCENT$(%s ур.)",
+        "en": "$PALETTE_VALUE$Buy out the status $PALETTE_ACCENT$(tier %s)",
+        "ua": "$PALETTE_VALUE$Перекупити статус $PALETTE_ACCENT$(%s рів.)"
+      },
+      "BUY_LORE": {
+        "ru": [
+          "",
+          "$PALETTE_MAIN$Следующий игрок сможет перекупить",
+          "$PALETTE_MAIN$статус только дороже этой цены.",
+          "",
+          "$PALETTE_SECONDARY$Стоимость: $PALETTE_VALUE$%s монет",
+          "",
+          "$PALETTE_SUCCESS$Нажмите, чтобы перекупить"
+        ],
+        "en": [
+          "",
+          "$PALETTE_MAIN$The next player will be able to buy",
+          "$PALETTE_MAIN$the status out only for more.",
+          "",
+          "$PALETTE_SECONDARY$Price: $PALETTE_VALUE$%s coins",
+          "",
+          "$PALETTE_SUCCESS$Click to buy out"
+        ],
+        "ua": [
+          "",
+          "$PALETTE_MAIN$Наступний гравець зможе перекупити",
+          "$PALETTE_MAIN$статус лише дорожче за цю ціну.",
+          "",
+          "$PALETTE_SECONDARY$Вартість: $PALETTE_VALUE$%s монет",
+          "",
+          "$PALETTE_SUCCESS$Натисніть, щоб перекупити"
+        ]
+      }
+    },
+    "ALREADY": {
+      "ru": "$PALETTE_ERROR$Вы уже лучший игрок",
+      "en": "$PALETTE_ERROR$You are already the best player",
+      "ua": "$PALETTE_ERROR$Ви вже найкращий гравець"
+    },
+    "PRICE_CHANGED": {
+      "ru": "$PALETTE_ERROR$Цена изменилась, теперь она $PALETTE_VALUE$%s $PALETTE_ERROR$монет. Откройте меню заново.",
+      "en": "$PALETTE_ERROR$The price has changed, it is now $PALETTE_VALUE$%s $PALETTE_ERROR$coins. Open the menu again.",
+      "ua": "$PALETTE_ERROR$Ціна змінилася, тепер вона $PALETTE_VALUE$%s $PALETTE_ERROR$монет. Відкрийте меню знову."
+    },
+    "NOT_ENOUGH": {
+      "ru": "$PALETTE_ERROR$Недостаточно монет: нужно $PALETTE_VALUE$%s",
+      "en": "$PALETTE_ERROR$Not enough coins: you need $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_ERROR$Недостатньо монет: потрібно $PALETTE_VALUE$%s"
+    },
+    "OUTBID": {
+      "ru": "$PALETTE_ERROR$Статус только что перекупили. Монеты возвращены, откройте меню заново.",
+      "en": "$PALETTE_ERROR$Someone has just bought the status. Your coins were returned, open the menu again.",
+      "ua": "$PALETTE_ERROR$Статус щойно перекупили. Монети повернуто, відкрийте меню знову."
+    },
+    "BOUGHT": {
+      "ru": "$PALETTE_SUCCESS$Вы стали лучшим игроком! Статус истекает через $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SUCCESS$You are now the best player! The status expires in $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SUCCESS$Ви стали найкращим гравцем! Статус спливає через $PALETTE_VALUE$%s"
+    },
+    "ANNOUNCE": {
+      "ru": "$PALETTE_VALUE$<b>Лучший игрок</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$%s $PALETTE_MAIN$выкупил статус лучшего игрока!",
+      "en": "$PALETTE_VALUE$<b>Best player</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$%s $PALETTE_MAIN$has bought the best player status!",
+      "ua": "$PALETTE_VALUE$<b>Найкращий гравець</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$%s $PALETTE_MAIN$викупив статус найкращого гравця!"
+    },
+    "STILL": {
+      "ru": "$PALETTE_VALUE$<b>Лучший игрок</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$Вы всё ещё лучший игрок, осталось $PALETTE_VALUE$%s",
+      "en": "$PALETTE_VALUE$<b>Best player</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$You are still the best player, $PALETTE_VALUE$%s $PALETTE_MAIN$left",
+      "ua": "$PALETTE_VALUE$<b>Найкращий гравець</b> $PALETTE_SECONDARY$| $PALETTE_MAIN$Ви все ще найкращий гравець, залишилось $PALETTE_VALUE$%s"
+    },
+    "LOCATION_SET": {
+      "ru": "$PALETTE_SUCCESS$Точка лучшего игрока установлена",
+      "en": "$PALETTE_SUCCESS$Best player location set",
+      "ua": "$PALETTE_SUCCESS$Точку найкращого гравця встановлено"
+    }
+  }
+}
