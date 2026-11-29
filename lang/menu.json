@@ -1,0 +1,19 @@
+{
+  "MENU": {
+    "PREVIOUS_PAGE": {
+      "ru": "$PALETTE_ACCENT$← Предыдущая страница",
+      "en": "$PALETTE_ACCENT$← Previous page",
+      "ua": "$PALETTE_ACCENT$← Попередня сторінка"
+    },
+    "NEXT_PAGE": {
+      "ru": "$PALETTE_ACCENT$Следующая страница →",
+      "en": "$PALETTE_ACCENT$Next page →",
+      "ua": "$PALETTE_ACCENT$Наступна сторінка →"
+    },
+    "PAGE": {
+      "ru": "$PALETTE_SECONDARY$Страница $PALETTE_VALUE$%s $PALETTE_SECONDARY$из $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Page $PALETTE_VALUE$%s $PALETTE_SECONDARY$of $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Сторінка $PALETTE_VALUE$%s $PALETTE_SECONDARY$з $PALETTE_VALUE$%s"
+    }
+  }
+}
