@@ -1,0 +1,46 @@
+{
+  "ECONOMY": {
+    "BALANCE": {
+      "ru": "$PALETTE_MAIN$У вас на балансе $PALETTE_VALUE$%s $PALETTE_MAIN$монет, $PALETTE_VALUE$%s $PALETTE_MAIN$золота",
+      "en": "$PALETTE_MAIN$Your balance: $PALETTE_VALUE$%s $PALETTE_MAIN$coins, $PALETTE_VALUE$%s $PALETTE_MAIN$gold",
+      "ua": "$PALETTE_MAIN$У вас на балансі $PALETTE_VALUE$%s $PALETTE_MAIN$монет, $PALETTE_VALUE$%s $PALETTE_MAIN$золота"
+    },
+    "CURRENCY": {
+      "COINS": {
+        "ru": "монет",
+        "en": "coins",
+        "ua": "монет"
+      },
+      "GOLD": {
+        "ru": "золота",
+        "en": "gold",
+        "ua": "золота"
+      }
+    },
+    "GIVEN": {
+      "ru": "$PALETTE_SUCCESS$Начислено $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$игроку $PALETTE_VALUE$%s$PALETTE_SUCCESS$. Теперь у него $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SUCCESS$Gave $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$to $PALETTE_VALUE$%s$PALETTE_SUCCESS$. New balance: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SUCCESS$Нараховано $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$гравцю $PALETTE_VALUE$%s$PALETTE_SUCCESS$. Тепер у нього $PALETTE_VALUE$%s"
+    },
+    "TAKEN": {
+      "ru": "$PALETTE_SUCCESS$Списано $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$у игрока $PALETTE_VALUE$%s$PALETTE_SUCCESS$. Теперь у него $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SUCCESS$Took $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$from $PALETTE_VALUE$%s$PALETTE_SUCCESS$. New balance: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SUCCESS$Списано $PALETTE_VALUE$%s %s $PALETTE_SUCCESS$у гравця $PALETTE_VALUE$%s$PALETTE_SUCCESS$. Тепер у нього $PALETTE_VALUE$%s"
+    },
+    "NOT_ENOUGH": {
+      "ru": "$PALETTE_ERROR$У игрока $PALETTE_VALUE$%s $PALETTE_ERROR$недостаточно %s",
+      "en": "$PALETTE_VALUE$%s $PALETTE_ERROR$doesn't have enough %s",
+      "ua": "$PALETTE_ERROR$У гравця $PALETTE_VALUE$%s $PALETTE_ERROR$недостатньо %s"
+    },
+    "PLAYER_NOT_FOUND": {
+      "ru": "$PALETTE_ERROR$Игрок $PALETTE_VALUE$%s $PALETTE_ERROR$не найден",
+      "en": "$PALETTE_ERROR$Player $PALETTE_VALUE$%s $PALETTE_ERROR$not found",
+      "ua": "$PALETTE_ERROR$Гравця $PALETTE_VALUE$%s $PALETTE_ERROR$не знайдено"
+    },
+    "INVALID_AMOUNT": {
+      "ru": "$PALETTE_ERROR$Сумма должна быть больше нуля",
+      "en": "$PALETTE_ERROR$Amount must be greater than zero",
+      "ua": "$PALETTE_ERROR$Сума має бути більшою за нуль"
+    }
+  }
+}
