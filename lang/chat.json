@@ -1,0 +1,15 @@
+{
+  "CHAT": {
+    "GLOBAL": {
+      "ru": "<light_purple><b>G | </b></light_purple><name> <gray>»</gray> <white><message>"
+    },
+    "LOCAL": {
+      "ru": "<gold><b>L | </b></gold><name> <gray>»</gray> <white><message>"
+    },
+    "NOBODY_HEARD": {
+      "ru": "<red>Вас никто не услышал",
+      "en": "<red>Nobody heard you",
+      "ua": "<red>Вас ніхто не почув"
+    }
+  }
+}
