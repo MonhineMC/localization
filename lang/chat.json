@@ -1,10 +1,10 @@
 {
   "CHAT": {
     "GLOBAL": {
-      "ru": "<light_purple><b>G | </b></light_purple><name> <gray>»</gray> <white><message>"
+      "ru": "<light_purple><b>G</b></light_purple> <gray>|</gray> <name> <gray>»</gray> <white><message>"
     },
     "LOCAL": {
-      "ru": "<gold><b>L | </b></gold><name> <gray>»</gray> <white><message>"
+      "ru": "<gold><b></b></gold>L <gray>|</gray><name> <gray>»</gray> <white><message>"
     },
     "NOBODY_HEARD": {
       "ru": "<red>Вас никто не услышал",
