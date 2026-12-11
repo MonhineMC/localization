@@ -130,9 +130,14 @@
       "ua": "$PALETTE_ERROR$Недостатньо монет: потрібно $PALETTE_VALUE$%s"
     },
     "OUTBID": {
-      "ru": "$PALETTE_ERROR$Статус только что перекупили. Монеты возвращены, откройте меню заново.",
-      "en": "$PALETTE_ERROR$Someone has just bought the status. Your coins were returned, open the menu again.",
-      "ua": "$PALETTE_ERROR$Статус щойно перекупили. Монети повернуто, відкрийте меню знову."
+      "ru": "$PALETTE_ERROR$Статус только что перекупили. Откройте меню заново.",
+      "en": "$PALETTE_ERROR$Someone has just bought the status. Open the menu again.",
+      "ua": "$PALETTE_ERROR$Статус щойно перекупили. Відкрийте меню знову."
+    },
+    "UNAVAILABLE": {
+      "ru": "$PALETTE_ERROR$Покупка статуса временно недоступна. Попробуйте позже.",
+      "en": "$PALETTE_ERROR$Purchases are temporarily unavailable. Try again later.",
+      "ua": "$PALETTE_ERROR$Купівля статусу тимчасово недоступна. Спробуйте пізніше."
     },
     "BOUGHT": {
       "ru": "$PALETTE_SUCCESS$Вы стали лучшим игроком! Статус истекает через $PALETTE_VALUE$%s",

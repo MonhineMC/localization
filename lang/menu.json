@@ -14,6 +14,61 @@
       "ru": "$PALETTE_SECONDARY$Страница $PALETTE_VALUE$%s $PALETTE_SECONDARY$из $PALETTE_VALUE$%s",
       "en": "$PALETTE_SECONDARY$Page $PALETTE_VALUE$%s $PALETTE_SECONDARY$of $PALETTE_VALUE$%s",
       "ua": "$PALETTE_SECONDARY$Сторінка $PALETTE_VALUE$%s $PALETTE_SECONDARY$з $PALETTE_VALUE$%s"
+    },
+    "BACK": {
+      "ru": "$PALETTE_ACCENT$Назад",
+      "en": "$PALETTE_ACCENT$Back",
+      "ua": "$PALETTE_ACCENT$Назад"
+    },
+    "BACK_LORE": {
+      "ru": "$PALETTE_SECONDARY$Вернуться в предыдущее меню",
+      "en": "$PALETTE_SECONDARY$Return to the previous menu",
+      "ua": "$PALETTE_SECONDARY$Повернутися до попереднього меню"
+    },
+    "CONFIRM": {
+      "ru": "$PALETTE_SUCCESS$Подтвердить",
+      "en": "$PALETTE_SUCCESS$Confirm",
+      "ua": "$PALETTE_SUCCESS$Підтвердити"
+    },
+    "CONFIRM_LORE": {
+      "ru": "$PALETTE_SECONDARY$Нажмите, чтобы подтвердить",
+      "en": "$PALETTE_SECONDARY$Click to confirm",
+      "ua": "$PALETTE_SECONDARY$Натисніть, щоб підтвердити"
+    },
+    "CANCEL": {
+      "ru": "$PALETTE_ERROR$Отмена",
+      "en": "$PALETTE_ERROR$Cancel",
+      "ua": "$PALETTE_ERROR$Скасувати"
+    },
+    "CANCEL_LORE": {
+      "ru": "$PALETTE_SECONDARY$Нажмите, чтобы отменить",
+      "en": "$PALETTE_SECONDARY$Click to cancel",
+      "ua": "$PALETTE_SECONDARY$Натисніть, щоб скасувати"
+    },
+    "ENABLED": {
+      "ru": "$PALETTE_SUCCESS$Включено",
+      "en": "$PALETTE_SUCCESS$Enabled",
+      "ua": "$PALETTE_SUCCESS$Увімкнено"
+    },
+    "DISABLED": {
+      "ru": "$PALETTE_ERROR$Выключено",
+      "en": "$PALETTE_ERROR$Disabled",
+      "ua": "$PALETTE_ERROR$Вимкнено"
+    },
+    "CLICK_TO_ENABLE": {
+      "ru": "$PALETTE_SECONDARY$Нажмите, чтобы включить",
+      "en": "$PALETTE_SECONDARY$Click to enable",
+      "ua": "$PALETTE_SECONDARY$Натисніть, щоб увімкнути"
+    },
+    "CLICK_TO_DISABLE": {
+      "ru": "$PALETTE_SECONDARY$Нажмите, чтобы выключить",
+      "en": "$PALETTE_SECONDARY$Click to disable",
+      "ua": "$PALETTE_SECONDARY$Натисніть, щоб вимкнути"
+    },
+    "CLICK_TO_OPEN": {
+      "ru": "$PALETTE_ACCENT$▸ Нажмите, чтобы открыть меню",
+      "en": "$PALETTE_ACCENT$▸ Click to open the menu",
+      "ua": "$PALETTE_ACCENT$▸ Натисніть, щоб відкрити меню"
     }
   }
 }
