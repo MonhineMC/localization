@@ -7,13 +7,16 @@
     },
     "CLICK_TO_USE_LORE": {
       "ru": [
-        "$PALETTE_SECONDARY$Нажмите ПКМ, чтобы активировать гаджет"
+        "$PALETTE_SECONDARY$Удерживайте ПКМ, чтобы натянуть лук.",
+        "$PALETTE_SECONDARY$Отпустите ПКМ, чтобы выстрелить."
       ],
       "en": [
-        "$PALETTE_SECONDARY$Click RMC to activate the gadget"
+        "$PALETTE_SECONDARY$Hold right-click to draw the bow.",
+        "$PALETTE_SECONDARY$Release to shoot."
       ],
       "ua": [
-        "$PALETTE_SECONDARY$Натисніть ПКМ, щоб активувати гаджет"
+        "$PALETTE_SECONDARY$Утримуйте ПКМ, щоб натягнути лук.",
+        "$PALETTE_SECONDARY$Відпустіть ПКМ, щоб вистрілити."
       ]
     },
     "DELETED_ALL": {
@@ -50,56 +53,6 @@
       "ru": "Нет активных гаджетов",
       "en": "No active gadgets",
       "ua": "Немає гаджетів"
-    },
-    "FAVORITE_CLEAR_LORE": {
-      "ru": [
-        "$PALETTE_SECONDARY$Нажмите, чтобы убрать все",
-        "$PALETTE_SECONDARY$гаджеты из избранного"
-      ],
-      "en": [
-        "$PALETTE_SECONDARY$Click to delete all",
-        "$PALETTE_SECONDARY$gadgets from favorites"
-      ],
-      "ua": [
-        "$PALETTE_SECONDARY$Натисніть, щоб прибрати всі",
-        "$PALETTE_SECONDARY$гаджети з обраного"
-      ]
-    },
-    "FAVORITE_CLEAR_NAME": {
-      "ru": "$PALETTE_ERROR$Очистить избранное",
-      "en": "$PALETTE_ERROR$Clear favorites",
-      "ua": "$PALETTE_ERROR$Очистити обране"
-    },
-    "FAVORITE_LORE": {
-      "ru": [
-        "$PALETTE_SECONDARY$Меню избранного - это меню для",
-        "$PALETTE_SECONDARY$быстрого запуска любого гаджета,",
-        "$PALETTE_SECONDARY$который вы сможете настроить под себя.",
-        "$PALETTE_SECONDARY$",
-        "$PALETTE_SECONDARY$Чтобы добавить предмет в избранное,",
-        "$PALETTE_SECONDARY$нажмите $PALETTE_ERROR$ПКМ $PALETTE_SECONDARY$по иконке желаемого гаджета"
-      ],
-      "en": [
-        "$PALETTE_SECONDARY$The favorites menu is the menu for",
-        "$PALETTE_SECONDARY$quick launch of any gadget,",
-        "$PALETTE_SECONDARY$which you can customize for yourself.",
-        "$PALETTE_SECONDARY$",
-        "$PALETTE_SECONDARY$To add an item to your favorites,",
-        "$PALETTE_SECONDARY$click $PALETTE_ERROR$RMC $PALETTE_SECONDARY$on the icon of the desired gadget"
-      ],
-      "ua": [
-        "$PALETTE_SECONDARY$Меню обраного - це меню для",
-        "$PALETTE_SECONDARY$швидкого запуску будь-якого гаджета,",
-        "$PALETTE_SECONDARY$який ви зможете налаштувати під себе.",
-        "$PALETTE_SECONDARY$",
-        "$PALETTE_SECONDARY$Щоб додати предмет в обране,",
-        "$PALETTE_SECONDARY$Натисніть $PALETTE_ERROR$ПКМ $PALETTE_SECONDARY$по іконці бажаного гаджета"
-      ]
-    },
-    "FAVORITE_NAME": {
-      "ru": "$PALETTE_SUCCESS$Избранное",
-      "en": "$PALETTE_SUCCESS$Favorites",
-      "ua": "$PALETTE_SUCCESS$Обране"
     },
     "MAIN_GUI_NAME": {
       "ru": "Гаджеты",
@@ -5759,6 +5712,1634 @@
         ]
       }
     },
+    "170": {
+      "NAME": {
+        "ru": "Покебол",
+        "en": "Pokeball",
+        "ua": "Покебол"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Говорят, если поймать им 1000 яиц,",
+          "$PALETTE_SECONDARY$то из него вылезет Пикачу."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$They say if you catch 1000 eggs with it,",
+          "$PALETTE_SECONDARY$then Pikachu will come out of it."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кажуть, якщо зловити ним 1000 яєць,",
+          "$PALETTE_SECONDARY$то з нього вилізе Пікачу."
+        ]
+      }
+    },
+    "171": {
+      "NAME": {
+        "ru": "H...",
+        "en": "N...",
+        "ua": "H..."
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Для истинных фанатов ;)"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$For true fans ;)"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Для справжніх фанатів ;)"
+        ]
+      }
+    },
+    "172": {
+      "NAME": {
+        "ru": "Зайчик",
+        "en": "Hare",
+        "ua": "Зайчик"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Милый белый зайчик"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Cute white hare"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Милий білий зайчик"
+        ]
+      }
+    },
+    "173": {
+      "NAME": {
+        "ru": "Олень",
+        "en": "Deer",
+        "ua": "Олень"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Тот самый олень Санты!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$The famous Santa's deer!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Той самий олень Санти!"
+        ]
+      }
+    },
+    "174": {
+      "NAME": {
+        "ru": "Ёлка",
+        "en": "Christmas tree",
+        "ua": "Ялинка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Если вы ещё не поставили",
+          "$PALETTE_SECONDARY$ёлку, то самое время это сделать!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$If you haven't put up your",
+          "$PALETTE_SECONDARY$Christmas tree yet, then it's time to do it!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Якщо ви ще не поставили",
+          "$PALETTE_SECONDARY$ялинку, то саме час це зробити!"
+        ]
+      }
+    },
+    "175": {
+      "NAME": {
+        "ru": "Венок",
+        "en": "Wreath",
+        "ua": "Вінок"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Поднимай новогоднее настроение!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Lift the New Year's mood!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Піднімай новорічний настрій!"
+        ]
+      }
+    },
+    "176": {
+      "NAME": {
+        "ru": "Сердце",
+        "en": "Heart",
+        "ua": "Серце"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Покажи всем, как ты их любишь с:"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Show your love с:"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Покажи всім, як ти їх любиш с:"
+        ]
+      }
+    },
+    "177": {
+      "NAME": {
+        "ru": "Гитара",
+        "en": "Guitar",
+        "ua": "Гітара"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Для музыкальных ценителей"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$For music connoisseurs"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Для музичних поціновувачів"
+        ]
+      }
+    },
+    "178": {
+      "NAME": {
+        "ru": "Деад Пул",
+        "en": "Deadpool",
+        "ua": "Деад Пул"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Но вы не бессмертны, нет"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$But you are not immortal, no"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Але ви не безсмертні, ні"
+        ]
+      }
+    },
+    "179": {
+      "NAME": {
+        "ru": "Пингвин",
+        "en": "Penguin",
+        "ua": "Пінгвін"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$..а у них есть коленки?"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$..and do they have knees?"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$..а у них є коліна?"
+        ]
+      }
+    },
+    "180": {
+      "NAME": {
+        "ru": "Собака",
+        "en": "Dog",
+        "ua": "Собака"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Верный товарищ и ",
+          "$PALETTE_SECONDARY$лучший друг, после духа.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Faithful companion and ",
+          "$PALETTE_SECONDARY$the best friend, after the spirit.."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Вірний товариш і ",
+          "$PALETTE_SECONDARY$кращий друг, після духу.."
+        ]
+      }
+    },
+    "181": {
+      "NAME": {
+        "ru": "Скелет",
+        "en": "Skeleton",
+        "ua": "Скелет"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Говорят, это портрет последнего Лорда."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$They say this is a portrait of the last Lord."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кажуть, це портрет останнього Лорда."
+        ]
+      }
+    },
+    "295": {
+      "NAME": {
+        "ru": "Дракончик",
+        "en": "Dragon",
+        "ua": "Дракончик"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Опасный и общительный дракончик"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$A dangerous and sociable dragon"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Небезпечний і товариський дракончик"
+        ]
+      }
+    },
+    "296": {
+      "NAME": {
+        "ru": "Зайка",
+        "en": "Hare",
+        "ua": "Зайка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Не советую попасть в его норку"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$I do not advise you to get into his hole"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Не раджу потрапити в його нірку"
+        ]
+      }
+    },
+    "297": {
+      "NAME": {
+        "ru": "Заяц",
+        "en": "Hare",
+        "ua": "Заєць"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Милый ушастик"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Cute ears!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Милий вухань"
+        ]
+      }
+    },
+    "298": {
+      "NAME": {
+        "ru": "Портал",
+        "en": "Portal",
+        "ua": "Портал"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Портал в никуда"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$A portal to nowhere"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Портал в нікуди"
+        ]
+      }
+    },
+    "299": {
+      "NAME": {
+        "ru": "Франция",
+        "en": "France",
+        "ua": "Франція"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Говорят, у носителей данного",
+          "$PALETTE_SECONDARY$баннера большая Эйфелева Башня"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$They say that the carriers of this",
+          "$PALETTE_SECONDARY$banner have a big Eiffel Tower"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кажуть, у носіїв цього",
+          "$PALETTE_SECONDARY$банера велика Ейфелева Вежа"
+        ]
+      }
+    },
+    "300": {
+      "NAME": {
+        "ru": "Польша",
+        "en": "Poland",
+        "ua": "Польща"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$KURWA MATKA PERDOLE"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$KURWA MATKA PERDOLE"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$KURWA MATKA PERDOLE"
+        ]
+      }
+    },
+    "301": {
+      "NAME": {
+        "ru": "Эстония",
+        "en": "Estonia",
+        "ua": "Естонія"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Славится Эстонскими морями"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Is famous for its Estonian seas"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Славиться Естонськими морями"
+        ]
+      }
+    },
+    "302": {
+      "NAME": {
+        "ru": "Германия",
+        "en": "Germany",
+        "ua": "Німеччина"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Говорят, там делают лучшие машины"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$They say the best cars are made there"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кажуть, там роблять кращі машини"
+        ]
+      }
+    },
+    "303": {
+      "NAME": {
+        "ru": "Италия",
+        "en": "Italy",
+        "ua": "Італія"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Если вы любите пиццу, это для вас"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$If you love pizza, then this is for you"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Якщо ви любите піцу, це для вас"
+        ]
+      }
+    },
+    "304": {
+      "NAME": {
+        "ru": "Великобритания",
+        "en": "Great Britain",
+        "ua": "Великобританія"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Столица Лондона? - Париж"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$The capital of London? It's Paris."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Столиця Лондона? - Париж"
+        ]
+      }
+    },
+    "305": {
+      "NAME": {
+        "ru": "Япония",
+        "en": "Japan",
+        "ua": "Японія"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Для любителей аниме самое то!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$The perfect fit for any anime lover!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Для любителів аніме саме те!"
+        ]
+      }
+    },
+    "306": {
+      "NAME": {
+        "ru": "Украина",
+        "en": "Ukraine",
+        "ua": "Україна"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Це Европа"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$This is Europe"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Це Європа"
+        ]
+      }
+    },
+    "307": {
+      "NAME": {
+        "ru": "Россия",
+        "en": "Russia",
+        "ua": "Росія"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Путин, водка, балалайка"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Putin, vodka, balalaika"
+        ],
+        "ua": [
+          "Путін, горілка, балалайка"
+        ]
+      }
+    },
+    "308": {
+      "NAME": {
+        "ru": "Facebook",
+        "en": "Facebook",
+        "ua": "Facebook"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Популярная соцсеть, но не у нас"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$A popular social network, but not here"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Популярна соціальна мережа, але не у нас"
+        ]
+      }
+    },
+    "311": {
+      "NAME": {
+        "ru": "Лавовый крипер",
+        "en": "Lava creeper",
+        "ua": "Лавовий кріпер"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Просто по-адски взрывается"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Explodes hellishly"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Просто пекельно вибухає"
+        ]
+      }
+    },
+    "312": {
+      "NAME": {
+        "ru": "Солнце",
+        "en": "Sun",
+        "ua": "Сонце"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Зимой топ всех брендов!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$In winter, the top of all brands!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Взимку топ всіх брендів!"
+        ]
+      }
+    },
+    "313": {
+      "NAME": {
+        "ru": "Ужас",
+        "en": "Horror",
+        "ua": "Жах"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Не пугайте детей, пожалуйста"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Don't scare children, please"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Не лякайте дітей, будь ласка"
+        ]
+      }
+    },
+    "314": {
+      "NAME": {
+        "ru": "Порг",
+        "en": "Porg",
+        "ua": "Порг"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Нет, это не белое пятно.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$No, this is not a white spot.."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Ні, це не біла пляма.."
+        ]
+      }
+    },
+    "315": {
+      "NAME": {
+        "ru": "Эндер ель",
+        "en": "Ender spruce",
+        "ua": "Ендер ялинка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Чтобы её выбросить, нужно ещё её найти.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$To throw it away, you first need to find it..."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Щоб її викинути, потрібно ще її знайти .."
+        ]
+      }
+    },
+    "316": {
+      "NAME": {
+        "ru": "Фигуры",
+        "en": "Shapes",
+        "ua": "Фігури"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Не говорите, пожалуйста, что это Голем."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Please don't say it's a Golem."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Не кажіть, будь ласка, що це Голем."
+        ]
+      }
+    },
+    "317": {
+      "NAME": {
+        "ru": "Чёрный кроль",
+        "en": "Black rabbit",
+        "ua": "Чорний кроль"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Потому что мы говорим расизму \"НЕТ\""
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Because we say NO to racism"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Тому що ми говоримо расизму \"НІ\""
+        ]
+      }
+    },
+    "318": {
+      "NAME": {
+        "ru": "Череп иссушителя",
+        "en": "Wither Skull",
+        "ua": "Череп зссушителя"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Не носите долго, а то череп будет ваш("
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Do not wear for a long time, otherwise the skull will be yours("
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Не носіть довго, а то череп буде ваш ("
+        ]
+      }
+    },
+    "319": {
+      "NAME": {
+        "ru": "Злорадствующая улыбка",
+        "en": "Gloating smile",
+        "ua": "Злорадісна посмішка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Злобный помидор,",
+          "$PALETTE_SECONDARY$или же как напугать ребенка"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Spiteful tomato",
+          "$PALETTE_SECONDARY$or how to scare a child"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Злісний помідор,",
+          "$PALETTE_SECONDARY$або ж як налякати дитину"
+        ]
+      }
+    },
+    "320": {
+      "NAME": {
+        "ru": "Инь-Янь",
+        "en": "Yin Yang",
+        "ua": "Інь-Янь"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$И нь, и Я нь"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Yin, Yang"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$І нь, і Я нь"
+        ]
+      }
+    },
+    "321": {
+      "NAME": {
+        "ru": "Чёрный плащ",
+        "en": "Black cape",
+        "ua": "Чорний плащ"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$И не говорите, что не похож!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$And don't say it doesn't resemble a thing!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$І не кажіть, що не схожий!"
+        ]
+      }
+    },
+    "322": {
+      "NAME": {
+        "ru": "Лиса",
+        "en": "Fox",
+        "ua": "Лис"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Кто скажет, что это похоже на трусы,",
+          "$PALETTE_SECONDARY$то можете ударить его, ну правда"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Whoever says it looks like underwear,",
+          "$PALETTE_SECONDARY$will be punched in the face, for real"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Хто скаже, що це схоже на труси,",
+          "$PALETTE_SECONDARY$того можете вдарити по обличчю, ну правда"
+        ]
+      }
+    },
+    "323": {
+      "NAME": {
+        "ru": "Белое лицо",
+        "en": "White face",
+        "ua": "Біле обличчя"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Взгляд голодного и грустного котика.",
+          "$PALETTE_SECONDARY$Захватите с собой колбаску!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$The look of a hungry and sad kitten.",
+          "$PALETTE_SECONDARY$Bring some bacon!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Погляд голодного і сумного котика.",
+          "$PALETTE_SECONDARY$Візьміть з собою ковбаску!"
+        ]
+      }
+    },
+    "324": {
+      "NAME": {
+        "ru": "Радужная стена",
+        "en": "Rainbow wall",
+        "ua": "Райдужна стіна"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Ходят слухи, что за ней вечеринка пони."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Rumor has it that there's a pony party going on behind it."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Ходять чутки, що за нею вечірка поні."
+        ]
+      }
+    },
+    "325": {
+      "NAME": {
+        "ru": "Курама",
+        "en": "Kurama",
+        "ua": "Курама"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Слишком негативное изображение"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Too negative image"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Занадто негативне зображення"
+        ]
+      }
+    },
+    "326": {
+      "NAME": {
+        "ru": "Презрение",
+        "en": "Contempt",
+        "ua": "Презирство"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Сжигает взглядом"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Burns with gaze"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Спалює поглядом"
+        ]
+      }
+    },
+    "327": {
+      "NAME": {
+        "ru": "Довольная уточка",
+        "en": "Satisfied duck",
+        "ua": "Задоволена качечка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$\"Улыбаемся и крякаем, парни!\""
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$\"Smile and quack, guys!\""
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$\"Посміхаємося і крякаємо, хлопці!\""
+        ]
+      }
+    },
+    "328": {
+      "NAME": {
+        "ru": "Замок",
+        "en": "Lock",
+        "ua": "Замок"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Приглядись. Там светлое будущее (и новые мини-игры)"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Take a closer look. There's a bright future (and new mini-games)"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Придивись. Там світле майбутнє (і нові міні-ігри)"
+        ]
+      }
+    },
+    "329": {
+      "NAME": {
+        "ru": "Оранжевый покебол",
+        "en": "Orange pokeball",
+        "ua": "Помаранчевий покебол"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Возможно, там оранжевый Пикачу"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Perhaps there is an orange Pikachu"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Можливо, там помаранчевий Пікачу"
+        ]
+      }
+    },
+    "330": {
+      "NAME": {
+        "ru": "Сердце-градиент",
+        "en": "Heart-gradient",
+        "ua": "Серце-градієнт"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Жаль, что не ножик, но тоже неплохо"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$It is a pity that it's not a knife, but also not bad"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Шкода, що не ножик, але теж непогано"
+        ]
+      }
+    },
+    "331": {
+      "NAME": {
+        "ru": "Оранжевый герб",
+        "en": "Orange coat of arms",
+        "ua": "Помаранчевий герб"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Рыцарский герб, во имя святого блока лазурита"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Knight's coat of arms, in the name of the holy block of lapis lazuli"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Лицарський герб, в ім'я святого блоку лазуриту"
+        ]
+      }
+    },
+    "332": {
+      "NAME": {
+        "ru": "Голубой морж",
+        "en": "Blue walrus",
+        "ua": "Блакитний морж"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$На самом деле, это рисунок 5-летного мальчика, но ведь он старался..."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$In fact, this is a drawing of a 5-year-old boy, but he tried so hard..."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Насправді, це малюнок 5-річного хлопчика, але ж він намагався ..."
+        ]
+      }
+    },
+    "333": {
+      "NAME": {
+        "ru": "Синяя маска",
+        "en": "Blue mask",
+        "ua": "Синя маска"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Для вас пусть будет бабочкой"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Let it be a butterfly for you"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Для вас нехай буде метеликом"
+        ]
+      }
+    },
+    "334": {
+      "NAME": {
+        "ru": "Пламя солнца",
+        "en": "Sun flame",
+        "ua": "Полум'я сонця"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$..эти и другие последствия (нар)котиков"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$..these and other effects of drugs"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$..ці та інші наслідки (нар) котиків"
+        ]
+      }
+    },
+    "335": {
+      "NAME": {
+        "ru": "Стена",
+        "en": "Wall",
+        "ua": "Стінка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Стильная кирпичная стеночка"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Stylish brick wall"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Стильна цегляна стінка"
+        ]
+      }
+    },
+    "336": {
+      "NAME": {
+        "ru": "Сакура",
+        "en": "Sakura",
+        "ua": "Сакура"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Целый пейзаж в одной картинке"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$The whole landscape in one picture"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Цілий пейзаж в одній картинці"
+        ]
+      }
+    },
+    "337": {
+      "NAME": {
+        "ru": "Кальмар",
+        "en": "Squid",
+        "ua": "Кальмар"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Да-да, это не осьминог"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Yes, yes, this is not an octopus"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Так-так, це не восьминіг"
+        ]
+      }
+    },
+    "338": {
+      "NAME": {
+        "ru": "Красный ромб",
+        "en": "Red rhombus",
+        "ua": "Червоний ромб"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Давайте называть его красивым ромбом, по рукам?"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Let's call it a pretty rhombus, agreed?"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Давайте називати його красивим ромбом, по руках?"
+        ]
+      }
+    },
+    "339": {
+      "NAME": {
+        "ru": "Mojang",
+        "en": "Mojang",
+        "ua": "Mojang"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Для особых любителей кубов ❤"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$For special cube lovers ❤"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Для особливих любителів кубів ❤"
+        ]
+      }
+    },
+    "340": {
+      "NAME": {
+        "ru": "Волк",
+        "en": "Wolf",
+        "ua": "Вовк"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Кусает за бочок"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Bites on the side"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кусає за бочок"
+        ]
+      }
+    },
+    "341": {
+      "NAME": {
+        "ru": "Ухмылка",
+        "en": "Smirk",
+        "ua": "Посмішка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Отличный способ подкатить к Алекс."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$A great pickup way"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Відмінний спосіб підкотити до Алекс."
+        ]
+      }
+    },
+    "342": {
+      "NAME": {
+        "ru": "Эндер лапша",
+        "en": "Ender noodles",
+        "ua": "Ендер локшина"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Приятного аппетита, ищите по всей кухне"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Enjoy your meal if you can find it"
+        ],
+        "ua": [
+          "Смачного, шукайте по всій кухні"
+        ]
+      }
+    },
+    "343": {
+      "NAME": {
+        "ru": "Клякса",
+        "en": "Blot",
+        "ua": "Пляма"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Вроде клякса, зато как красиво!"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Looks like a blot, and yet beautiful!"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Начебто пляма, зате як красиво!"
+        ]
+      }
+    },
+    "344": {
+      "NAME": {
+        "ru": "Задумчивый олень",
+        "en": "Thoughtful deer",
+        "ua": "Замислений олень"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Говорят, что он вдохновляет перед экзаменами"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$They say itinspires before exams"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Кажуть, що він надихає перед іспитами"
+        ]
+      }
+    },
+    "345": {
+      "NAME": {
+        "ru": "Страх",
+        "en": "Fear",
+        "ua": "Страх"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Не бойтесь, мы его зацензурили"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Don't be afraid, we censored it"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Не бійтеся, ми його зацензурили"
+        ]
+      }
+    },
+    "346": {
+      "NAME": {
+        "ru": "Тучка",
+        "en": "Cloud",
+        "ua": "Хмаринка"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$..и вовсе не медведь.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$..not a bear at all.."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$..і зовсім не ведмідь.."
+        ]
+      }
+    },
+    "347": {
+      "NAME": {
+        "ru": "Футуристический кроль",
+        "en": "Futuristic rabbit",
+        "ua": "Футуристичний кроль"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Слишком круто для этого сервера..."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Too cool for this rabbit..."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Занадто круто для цього серверу..."
+        ]
+      }
+    },
+    "348": {
+      "NAME": {
+        "ru": "Соблазнительный магма-куб",
+        "en": "Seductive Magma Cube",
+        "ua": "Спокусливий магма-куб"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Именно так флиртуют магма-кубы.",
+          "$PALETTE_SECONDARY$И нет, это не развидеть"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$This is how Magma Cubes flirt.",
+          "$PALETTE_SECONDARY$And no, you can't unsee it now."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Саме так фліртують магма-куби.",
+          "$PALETTE_SECONDARY$І ні, це неможливо розбачити"
+        ]
+      }
+    },
+    "349": {
+      "NAME": {
+        "ru": "Взгляд из темноты",
+        "en": "A look from the dark",
+        "ua": "Погляд крізь темряву"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Если долго смотреть в темноту,",
+          "$PALETTE_SECONDARY$то темнота начнет смотреть на тебя"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$If you stare into the darkness for a long time,",
+          "$PALETTE_SECONDARY$then darkness begins to stare at you."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Якщо довго дивитися в темряву,",
+          "$PALETTE_SECONDARY$то темрява почне дивитися на тебе"
+        ]
+      }
+    },
+    "350": {
+      "NAME": {
+        "ru": "Чёрный гаст",
+        "en": "Black Ghast",
+        "ua": "Чорний гаст"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Гаст курильщика"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$A smoker's Ghast"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Гаст курця"
+        ]
+      }
+    },
+    "351": {
+      "NAME": {
+        "ru": "Серый герб",
+        "en": "Gray coat of arms",
+        "ua": "Сірий герб"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$И ни капли не блеклый"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$And not a bit faded"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$І ні краплі не бляклий"
+        ]
+      }
+    },
+    "352": {
+      "NAME": {
+        "ru": "Лайк",
+        "en": "Like",
+        "ua": "Лайк"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Просто царский лайк от самого Бог Румайна"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Just a royal like from God Rumayn himself"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Просто царський лайк від самого Бога Румайна"
+        ]
+      }
+    },
+    "353": {
+      "NAME": {
+        "ru": "Рыжая морда",
+        "en": "Ginger muzzle",
+        "ua": "Руда морда"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Последнее, что видишь,",
+          "$PALETTE_SECONDARY$дергая рыжего кота за хвост"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$This is the last thing you see when",
+          "$PALETTE_SECONDARY$pulling a ginger cat by the tail"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Останнє, що бачиш,",
+          "$PALETTE_SECONDARY$смикаючи рудого кота за хвіст"
+        ]
+      }
+    },
+    "354": {
+      "NAME": {
+        "ru": "Встреча в аду",
+        "en": "Meeting in hell",
+        "ua": "Зустріч в пеклі"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Картина маслом:",
+          "$PALETTE_SECONDARY$читера встречают у своего котла"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Oil painting:",
+          "$PALETTE_SECONDARY$the cheater is greeted at his cauldron"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Картина маслом:",
+          "$PALETTE_SECONDARY$чітера зустрічають у свого котла"
+        ]
+      }
+    },
+    "355": {
+      "NAME": {
+        "ru": "Красный крипер",
+        "en": "Red creeper",
+        "ua": "Червоний кріпер"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Страшно представить,",
+          "$PALETTE_SECONDARY$почему он такой.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Scary to imagine",
+          "$PALETTE_SECONDARY$why he is like this.."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Страшно уявити,",
+          "$PALETTE_SECONDARY$чому він такий.."
+        ]
+      }
+    },
+    "356": {
+      "NAME": {
+        "ru": "Кукла",
+        "en": "Doll",
+        "ua": "Лялька"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Нынче игрушки какие-то страшные"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Today the toys are some kind of scary"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Нині іграшки якісь страшні"
+        ]
+      }
+    },
+    "357": {
+      "NAME": {
+        "ru": "Презрение гаста",
+        "en": "Ghast's contempt",
+        "ua": "Презирство Гаста"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$\"Ты же не видел, как я плачу?\""
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$\"You didn't see me crying, did you?\""
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$\"Ти ж не бачив, як я плачу?\""
+        ]
+      }
+    },
+    "358": {
+      "NAME": {
+        "ru": "Тыква",
+        "en": "Pumpkin",
+        "ua": "Гарбуз"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Эта тыква на стиле, а ты нет"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$This pumpkin is stylish, and you aren't"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Цей гарбуз на стилі, а ти ні"
+        ]
+      }
+    },
+    "359": {
+      "NAME": {
+        "ru": "Веселая тыква",
+        "en": "Happy pumpkin",
+        "ua": "Веселий гарбуз"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Никто не знает,",
+          "$PALETTE_SECONDARY$что прячется за этой улыбкой"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$No one knows",
+          "$PALETTE_SECONDARY$what's hidden behind this smile"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Ніхто не знає,",
+          "$PALETTE_SECONDARY$що ховається за цією усмішкою"
+        ]
+      }
+    },
+    "360": {
+      "NAME": {
+        "ru": "Внеземное лицо",
+        "en": "Extraterrestrial face",
+        "ua": "Позаземне обличчя"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Может так выглядит",
+          "$PALETTE_SECONDARY$циливизация вне Земли?"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Maybe, this is what a civilization",
+          "$PALETTE_SECONDARY$outside the Earth looks like?"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Може, так виглядає",
+          "$PALETTE_SECONDARY$цивілізація поза Землею?"
+        ]
+      }
+    },
+    "361": {
+      "NAME": {
+        "ru": "Карандаш",
+        "en": "Pencil",
+        "ua": "Олівець"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Помогает стереть ошибки,",
+          "$PALETTE_SECONDARY$ну и не только"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Help erase mistakes,",
+          "$PALETTE_SECONDARY$and not only that"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Допомагає стерти помилки,",
+          "$PALETTE_SECONDARY$ну і не тільки"
+        ]
+      }
+    },
+    "362": {
+      "NAME": {
+        "ru": "Морской камень",
+        "en": "Sea stone",
+        "ua": "Морський камінь"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$\"А ты случаем не рыба?\""
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$\"You wouldn't happen to be a fish, would you?\""
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$\"А ти, бува, не риба?\""
+        ]
+      }
+    },
+    "363": {
+      "NAME": {
+        "ru": "Призрак",
+        "en": "Ghost",
+        "ua": "Привид"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Да, вам не померещилось"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Yes, you really saw me"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Так, вам не здалося"
+        ]
+      }
+    },
+    "364": {
+      "NAME": {
+        "ru": "Злой лис",
+        "en": "Angry fox",
+        "ua": "Злий лис"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Злой и страшный рыжий лис.."
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$An angry and scary red fox.."
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Злий і страшний рудий лис .."
+        ]
+      }
+    },
+    "365": {
+      "NAME": {
+        "ru": "Пережаренный кролик",
+        "en": "Overcooked rabbit",
+        "ua": "Пересмажений кролик"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$\"..но я только учусь..\""
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$\"..but I'm just learning yet..\""
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$\"..але я тільки навчаюсь..\""
+        ]
+      }
+    },
+    "366": {
+      "NAME": {
+        "ru": "Удивленный крипер",
+        "en": "Surprised creeper",
+        "ua": "Здивований кріпер"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Трудно удивить кри..о смотри, котёнок"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$It's hard to surprise a cree... oh look, a kitten"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Важко здивувати крі..о дивись, кошеня"
+        ]
+      }
+    },
+    "367": {
+      "NAME": {
+        "ru": "Фиолетовый венок",
+        "en": "Purple wreath",
+        "ua": "Фіолетовий вінок"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Можно повесить и на стене, и на голове"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Can be hung both on the wall and on the head"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Можна повісити і на стіні, і на голові"
+        ]
+      }
+    },
+    "368": {
+      "NAME": {
+        "ru": "Олень",
+        "en": "Deer",
+        "ua": "Олень"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Чрезвыйчайно благороден"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Extremely noble"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Надзвичайно шляхетний"
+        ]
+      }
+    },
+    "369": {
+      "NAME": {
+        "ru": "Фантом",
+        "en": "Phantom",
+        "ua": "Фантом"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$— Страшно, вырубай (гаджет)"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$— Scary, cut it out (gadget)"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$— Страшно, вирубай (гаджет)"
+        ]
+      }
+    },
+    "370": {
+      "NAME": {
+        "ru": "Дух иссушителя",
+        "en": "Wither spirit",
+        "ua": "Дух зсушителя"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$Охотится за душами в душе"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$Hunts souls in the shower"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$Полює за душами в душі"
+        ]
+      }
+    },
+    "371": {
+      "NAME": {
+        "ru": "Неоновая стена",
+        "en": "Neon wall",
+        "ua": "Неонова стеля"
+      },
+      "LORE": {
+        "ru": [
+          "$PALETTE_SECONDARY$..или почему я бросил наркотики"
+        ],
+        "en": [
+          "$PALETTE_SECONDARY$..or the reason I quit doing drugs"
+        ],
+        "ua": [
+          "$PALETTE_SECONDARY$..або чому я кинув наркотики"
+        ]
+      }
+    },
+    "EMOTE_CAPTION": {
+      "ANGRY": {
+        "ru": "$PALETTE_ERROR$Р-р-р!",
+        "en": "$PALETTE_ERROR$Grrr!",
+        "ua": "$PALETTE_ERROR$Р-р-р!"
+      },
+      "CRY": {
+        "ru": "$PALETTE_ACCENT$Всхлип…",
+        "en": "$PALETTE_ACCENT$Sniff…",
+        "ua": "$PALETTE_ACCENT$Схлип…"
+      },
+      "SLEEPY": {
+        "ru": "$PALETTE_SECONDARY$Хр-р-р…",
+        "en": "$PALETTE_SECONDARY$Zzz…",
+        "ua": "$PALETTE_SECONDARY$Хр-р-р…"
+      }
+    },
     "CAN_AVAILABLE": {
       "ru": "Можно получить:",
       "en": "Can be received:",
@@ -5773,16 +7354,6 @@
       "ru": "$PALETTE_WARNING$► Нажмите, чтобы активировать гаджет",
       "en": "$PALETTE_WARNING$► Click to activate a gadget",
       "ua": "$PALETTE_WARNING$► Натисніть, щоб активувати гаджет"
-    },
-    "FAVORITE_ADD": {
-      "ru": "$PALETTE_SUCCESS$ПКМ, чтобы добавить в избранное",
-      "en": "$PALETTE_SUCCESS$RMC to add to favorites",
-      "ua": "$PALETTE_SUCCESS$ПКМ, щоб додати в обране"
-    },
-    "FAVORITE_REMOVE": {
-      "ru": "$PALETTE_ERROR$ПКМ, чтобы убрать из избранного",
-      "en": "$PALETTE_ERROR$LMC to delete from favorites",
-      "ua": "$PALETTE_ERROR$ПКМ, щоб видалити із обраного"
     },
     "GIVE_BOX": {
       "ru": "$PALETTE_SECONDARY$Выпадает из $PALETTE_ACCENT$Сундука удачи $PALETTE_SECONDARY$(%s$PALETTE_SECONDARY$)",
@@ -6321,11 +7892,6 @@
       "en": "$PALETTE_WARNING$Your previous action is still in progress.",
       "ua": "$PALETTE_WARNING$Попередня дія ще виконується."
     },
-    "FAVORITES_FULL": {
-      "ru": "$PALETTE_WARNING$В избранном уже девять гаджетов.",
-      "en": "$PALETTE_WARNING$You already have nine favorites.",
-      "ua": "$PALETTE_WARNING$В обраному вже девʼять гаджетів."
-    },
     "HAT_SLOT_OCCUPIED": {
       "ru": "$PALETTE_WARNING$Освободите слот шлема, чтобы надеть гаджет.",
       "en": "$PALETTE_WARNING$Free your helmet slot to equip this gadget.",
@@ -6335,6 +7901,21 @@
       "ru": "$PALETTE_WARNING$Для лука нужен свободный слот %s на панели быстрого доступа.",
       "en": "$PALETTE_WARNING$Free hotbar slot %s to equip the bow.",
       "ua": "$PALETTE_WARNING$Звільніть слот %s на панелі швидкого доступу для лука."
+    },
+    "COMPANION_ENTITY_NAME": {
+      "ru": "<yellow>Компаньон</yellow>",
+      "en": "<yellow>Companion</yellow>",
+      "ua": "<yellow>Компаньйон</yellow>"
+    },
+    "BOW_AMMO": {
+      "ru": "$PALETTE_SECONDARY$Стрела телепортации",
+      "en": "$PALETTE_SECONDARY$Teleportation Arrow",
+      "ua": "$PALETTE_SECONDARY$Стріла телепортації"
+    },
+    "BOW_AMMO_SLOT_REQUIRED": {
+      "ru": "$PALETTE_WARNING$Освободите один слот инвентаря для стрелы телепортации.",
+      "en": "$PALETTE_WARNING$Free one inventory slot for the teleportation arrow.",
+      "ua": "$PALETTE_WARNING$Звільніть один слот інвентарю для стріли телепортації."
     },
     "BOW_COOLDOWN": {
       "ru": "$PALETTE_WARNING$Лук перезаряжается.",
