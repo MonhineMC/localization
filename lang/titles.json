@@ -1,0 +1,111 @@
+{
+  "TITLES": {
+    "MENU": {
+      "ru": "<aqua>Титулы",
+      "en": "<aqua>Titles",
+      "ua": "<aqua>Титули"
+    },
+    "EMPTY": {
+      "ru": "<gray>Титулов пока нет",
+      "en": "<gray>No titles yet",
+      "ua": "<gray>Титулів поки немає"
+    },
+    "ID": {
+      "ru": "<gray>ID: <white>%s",
+      "en": "<gray>ID: <white>%s",
+      "ua": "<gray>ID: <white>%s"
+    },
+    "PRICE": {
+      "ru": "<gray>Цена: <gold>%s золота",
+      "en": "<gray>Price: <gold>%s gold",
+      "ua": "<gray>Ціна: <gold>%s золота"
+    },
+    "BUY": {
+      "ru": "<aqua>Нажмите, чтобы купить",
+      "en": "<aqua>Click to buy",
+      "ua": "<aqua>Натисніть, щоб купити"
+    },
+    "CONFIRM": {
+      "ru": "<yellow>Нажмите ещё раз, чтобы подтвердить покупку",
+      "en": "<yellow>Click again to confirm your purchase",
+      "ua": "<yellow>Натисніть ще раз, щоб підтвердити покупку"
+    },
+    "DONATE_ONLY": {
+      "ru": "<light_purple>Доступен только за донат",
+      "en": "<light_purple>Donation exclusive",
+      "ua": "<light_purple>Доступний лише за донат"
+    },
+    "SELECT": {
+      "ru": "<green>Нажмите, чтобы надеть титул",
+      "en": "<green>Click to equip this title",
+      "ua": "<green>Натисніть, щоб вибрати титул"
+    },
+    "REMOVE": {
+      "ru": "<green>Титул надет. <gray>Нажмите, чтобы снять",
+      "en": "<green>Equipped. <gray>Click to remove",
+      "ua": "<green>Титул вибрано. <gray>Натисніть, щоб зняти"
+    },
+    "PURCHASED": {
+      "ru": "<green>Титул куплен. Выберите его в меню, чтобы надеть.",
+      "en": "<green>Title purchased. Select it in the menu to equip it.",
+      "ua": "<green>Титул куплено. Виберіть його в меню, щоб надіти."
+    },
+    "SELECTED": {
+      "ru": "<green>Титул надет.",
+      "en": "<green>Title equipped.",
+      "ua": "<green>Титул вибрано."
+    },
+    "REMOVED": {
+      "ru": "<green>Титул снят.",
+      "en": "<green>Title removed.",
+      "ua": "<green>Титул знято."
+    },
+    "NOT_ENOUGH": {
+      "ru": "<red>Недостаточно золота.",
+      "en": "<red>Not enough gold.",
+      "ua": "<red>Недостатньо золота."
+    },
+    "UNAVAILABLE": {
+      "ru": "<red>Этот титул недоступен.",
+      "en": "<red>This title is unavailable.",
+      "ua": "<red>Цей титул недоступний."
+    },
+    "UNKNOWN_TITLE": {
+      "ru": "<red>Титул «<id>» не найден.",
+      "en": "<red>Title ‘<id>’ was not found.",
+      "ua": "<red>Титул «<id>» не знайдено."
+    },
+    "UNKNOWN_PLAYER": {
+      "ru": "<red>Игрок <player> не найден.",
+      "en": "<red>Player <player> was not found.",
+      "ua": "<red>Гравця <player> не знайдено."
+    },
+    "GIVEN": {
+      "ru": "<green>Титул <title> <green>выдан игроку <player>.",
+      "en": "<green>Granted <title> <green>to <player>.",
+      "ua": "<green>Титул <title> <green>видано гравцеві <player>."
+    },
+    "ALREADY_OWNED": {
+      "ru": "<yellow>У игрока <player> уже есть титул <title><yellow>.",
+      "en": "<yellow><player> already owns <title><yellow>.",
+      "ua": "<yellow>Гравець <player> вже має титул <title><yellow>."
+    },
+    "ERROR": {
+      "ru": "<red>Не удалось обновить титулы. Попробуйте ещё раз.",
+      "en": "<red>Could not update titles. Try again.",
+      "ua": "<red>Не вдалося оновити титули. Спробуйте ще раз."
+    },
+    "NAME": {
+      "LEGEND": {
+        "ru": "<gold>Легенда",
+        "en": "<gold>Legend",
+        "ua": "<gold>Легенда"
+      },
+      "CODER": {
+        "ru": "<red>Кодер",
+        "en": "<red>Coder",
+        "ua": "<red>Кодер"
+      }
+    }
+  }
+}
