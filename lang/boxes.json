@@ -1,0 +1,459 @@
+{
+  "BOX": {
+    "ADMIN_GIVEN": {
+      "ru": "$PALETTE_SUCCESS$Игроку $PALETTE_VALUE$%0 <reset>$PALETTE_SUCCESS$выдан бокс типа $PALETTE_VALUE$%1 <reset>$PALETTE_SUCCESS$с редкостью $PALETTE_VALUE$%2",
+      "en": "$PALETTE_SUCCESS$Gave $PALETTE_VALUE$%0 <reset>$PALETTE_SUCCESS$a box of type $PALETTE_VALUE$%1 <reset>$PALETTE_SUCCESS$with rarity $PALETTE_VALUE$%2"
+    },
+    "ADMIN_UNKNOWN_BOX": {
+      "ru": "$PALETTE_ERROR$Неизвестный тип или редкость бокса.",
+      "en": "$PALETTE_ERROR$Unknown box type or rarity."
+    },
+    "CANCEL_OPENING": {
+      "ru": "$PALETTE_ERROR$Отменить открытие бокса",
+      "en": "$PALETTE_ERROR$Cancel box opening"
+    },
+    "CANT_CANCEL_NOW": {
+      "ru": "$PALETTE_ERROR$В данный момент отменить открытие бокса невозможно",
+      "en": "$PALETTE_ERROR$You cannot cancel box opening at this moment"
+    },
+    "CLOSE_GUI": {
+      "ru": "$PALETTE_ERROR$Закрыть",
+      "en": "$PALETTE_ERROR$Close"
+    },
+    "COINS_REQUIRE_MODE": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Этот бокс нельзя купить за монеты на текущем сервере.",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$You cannot buy this box with coins on this server."
+    },
+    "CONTRABAND_NPC_HOLOGRAM_ACTION": {
+      "ru": "$PALETTE_SUCCESS$НАЖМИТЕ ПКМ",
+      "en": "<yellow>Click to open"
+    },
+    "CONTRABAND_NPC_HOLOGRAM_TITLE": {
+      "ru": "$PALETTE_ACCENT$<b>Боксы",
+      "en": "$PALETTE_ACCENT$<b>Boxes"
+    },
+    "DUPLICATE_GOLD": {
+      "ru": "$PALETTE_MAIN$Поскольку у вас уже есть это, вы получаете <reset>$PALETTE_VALUE$%0<reset>$PALETTE_MAIN$.",
+      "en": "$PALETTE_MAIN$Since you already have this, you receive <reset>$PALETTE_VALUE$%0<reset>$PALETTE_MAIN$."
+    },
+    "ERROR_OCCURRED": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Не удалось выполнить операцию с боксом.",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Could not complete the box operation."
+    },
+    "LEFT_TIME": {
+      "ru": "У вас есть ещё <reset>$PALETTE_ACCENT$%0 секунд <reset>$PALETTE_MAIN$до выбора",
+      "en": "You have <reset>$PALETTE_ACCENT$%0 seconds <reset>$PALETTE_MAIN$left until selection"
+    },
+    "MASS_OPEN_AVAILABLE": {
+      "ru": "$PALETTE_MAIN$Доступно боксов для быстрого открытия: <reset>$PALETTE_ACCENT$%0",
+      "en": "$PALETTE_MAIN$Boxes available for quick opening: <reset>$PALETTE_ACCENT$%0"
+    },
+    "MASS_OPEN_CONFIRMATION_GUI": {
+      "ru": "Подтверждение быстрого открытия боксов",
+      "en": "Quick Box Opening Confirmation"
+    },
+    "MASS_OPEN_ITEM_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Позволяет открыть сразу несколько боксов.",
+        "$PALETTE_SECONDARY$Чем больше откроете — тем быстрее получите награды.",
+        ""
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$Allows you to open multiple boxes at once.",
+        "$PALETTE_SECONDARY$The more you open — the faster you get rewards.",
+        ""
+      ]
+    },
+    "MASS_OPEN_ITEM_NAME": {
+      "ru": "$PALETTE_ACCENT$Быстрое открытие боксов",
+      "en": "$PALETTE_ACCENT$Quick Box Opening"
+    },
+    "MASS_OPEN_NO_BOXES": {
+      "ru": "$PALETTE_ERROR$У вас нет доступных боксов для быстрого открытия",
+      "en": "$PALETTE_ERROR$You have no boxes available for quick opening"
+    },
+    "MASS_OPEN_PERMISSION_REQUIRED": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$У вас нет доступа к <reset>$PALETTE_ACCENT$быстрому открытию боксов<reset>$PALETTE_MAIN$.",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$You do not have access to <reset>$PALETTE_ACCENT$Quick Box Opening<reset>$PALETTE_MAIN$."
+    },
+    "MASS_OPEN_TOTAL": {
+      "ru": "$PALETTE_MAIN$Система <reset>$PALETTE_ACCENT$быстрого открытия<reset>$PALETTE_MAIN$ раскрыла для вас <reset>$PALETTE_SUCCESS$%0<reset>$PALETTE_MAIN$ боксов!",
+      "en": "$PALETTE_MAIN$The <reset>$PALETTE_ACCENT$Quick Open<reset>$PALETTE_MAIN$ system has unlocked <reset>$PALETTE_SUCCESS$%0<reset>$PALETTE_MAIN$ boxes for you!"
+    },
+    "NO_AVAILABLE_SLOTS": {
+      "ru": "$PALETTE_ERROR$У вас нет доступных слотов для боксов",
+      "en": "$PALETTE_ERROR$You have no available box slots"
+    },
+    "NOT_ENOUGH_COINS": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$На вашем игровом аккаунте недостаточно <reset><dark_green>монет<reset>$PALETTE_ERROR$ для приобретения данного бокса. <reset>$PALETTE_VALUE$Золото <reset>$PALETTE_ERROR$можно конвертировать в <reset><dark_green>монеты режима<reset>$PALETTE_ERROR$, а так же монеты можно зарабатывать во время игры и выполнения квестов",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Your game account does not have enough <reset><dark_green>coins<reset>$PALETTE_ERROR$ to purchase this box. <reset>$PALETTE_VALUE$Gold <reset>$PALETTE_ERROR$can be converted into <reset><dark_green>mode coins<reset>$PALETTE_ERROR$, and coins can also be earned while playing and completing quests"
+    },
+    "NOT_ENOUGH_GOLD": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$На вашем игровом аккаунте недостаточно <reset>$PALETTE_VALUE$золота<reset>$PALETTE_ERROR$ для приобретения данного бокса.",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Your game account does not have enough <reset>$PALETTE_VALUE$gold<reset>$PALETTE_ERROR$ to purchase this box."
+    },
+    "NOT_FOUND": {
+      "ru": "$PALETTE_ERROR$Бокс не найден",
+      "en": "$PALETTE_ERROR$Box not found"
+    },
+    "NOT_PURCHASABLE_ANY": {
+      "ru": [
+        "",
+        "§сДанный бокс нельзя купить"
+      ],
+      "en": [
+        "",
+        "$PALETTE_ERROR$This box cannot be purchased"
+      ]
+    },
+    "OPEN_ANIMATION_HOLOGRAM_TITLE": {
+      "ru": "$PALETTE_VALUE$<b>НАЖМИ",
+      "en": "$PALETTE_VALUE$<b>CLICK"
+    },
+    "OPENED_REWARD": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$Игрок %2 <reset>$PALETTE_MAIN$открыл %3 <reset>$PALETTE_MAIN$редкости %1 <reset>$PALETTE_MAIN$и получил из него <reset>$PALETTE_ACCENT$%0<reset>$PALETTE_MAIN$. <reset>$PALETTE_MAIN$Хочешь так же? <reset>$PALETTE_ACCENT$Не упусти шанс открыть бокс<reset>$PALETTE_MAIN$!",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$Player %2 <reset>$PALETTE_MAIN$opened %3 <reset>$PALETTE_MAIN$rarity %1 <reset>$PALETTE_MAIN$and received <reset>$PALETTE_ACCENT$%0<reset>$PALETTE_MAIN$. <reset>$PALETTE_MAIN$Want the same? <reset>$PALETTE_ACCENT$Don’t miss your chance to open a box<reset>$PALETTE_MAIN$!"
+    },
+    "OPENED_REWARD_SELF": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$Вы открыли бокс с типом редкости %1 <reset>$PALETTE_MAIN$и получили <reset>$PALETTE_ACCENT$%0",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$You opened a box of rarity %1 <reset>$PALETTE_MAIN$and received <reset>$PALETTE_ACCENT$%0"
+    },
+    "OPENED_REWARD_SUBTITLE": {
+      "ru": "$PALETTE_MAIN$Редкость бокса: %0",
+      "en": "$PALETTE_MAIN$Box rarity: %0"
+    },
+    "OPENED_REWARD_TITLE": {
+      "ru": "$PALETTE_ACCENT$%0",
+      "en": "$PALETTE_ACCENT$%0"
+    },
+    "PLAYER_GUI": {
+      "ru": "Мои боксы",
+      "en": "My Boxes"
+    },
+    "PURCHASABLE_COINS": {
+      "ru": [
+        "",
+        "$PALETTE_SUCCESS$▸ ЛКМ, чтобы перейти в раздел и купить за <reset><dark_green>монеты"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SUCCESS$▸ LMB to go to the section and buy with <reset><dark_green>coins"
+      ]
+    },
+    "PURCHASABLE_COINS_ONLY": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Данный бокс можно купить только за <reset><dark_green>монеты",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы перейти в раздел"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$This box can only be purchased with <reset><dark_green>coins",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to go to the section"
+      ]
+    },
+    "PURCHASABLE_GOLD": {
+      "ru": [
+        "$PALETTE_SUCCESS$▸ ПКМ, чтобы перейти в раздел и купить за <reset>$PALETTE_VALUE$золото",
+        "",
+        "$PALETTE_ERROR$От вашего выбора будет зависеть валюта,",
+        "$PALETTE_ERROR$в которой будут покупаться боксы"
+      ],
+      "en": [
+        "$PALETTE_SUCCESS$▸ RMB to go to the section and buy with <reset>$PALETTE_VALUE$gold",
+        "",
+        "$PALETTE_ERROR$Your choice will determine the currency",
+        "$PALETTE_ERROR$used to purchase boxes"
+      ]
+    },
+    "PURCHASABLE_GOLD_ONLY": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Данный бокс можно купить только за <reset>$PALETTE_VALUE$золото",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы перейти в раздел"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$This box can only be purchased with <reset>$PALETTE_VALUE$gold",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to go to the section"
+      ]
+    },
+    "PURCHASE_AMOUNT_DECREASE": {
+      "ru": "$PALETTE_ACCENT$Уменьшить количество",
+      "en": "$PALETTE_ACCENT$Decrease quantity"
+    },
+    "PURCHASE_AMOUNT_INCREASE": {
+      "ru": "$PALETTE_ACCENT$Увеличить количество",
+      "en": "$PALETTE_ACCENT$Increase quantity"
+    },
+    "PURCHASE_CONFIRM": {
+      "ru": "Покупка бокса",
+      "en": "Box Purchase"
+    },
+    "PURCHASE_GUI": {
+      "ru": "Покупка боксов",
+      "en": "Purchase Boxes"
+    },
+    "PURCHASE_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Покупайте уникальные боксы, наполненные",
+        "$PALETTE_SECONDARY$редкими и ценными наградами."
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$Buy unique boxes filled with",
+        "$PALETTE_SECONDARY$rare and valuable rewards"
+      ]
+    },
+    "RANK_DURATION": {
+      "ru": "%0 дн.",
+      "en": "%0 days"
+    },
+    "RANK_FOREVER": {
+      "ru": "$PALETTE_ERROR$навсегда",
+      "en": "$PALETTE_ERROR$forever"
+    },
+    "RANK_GRANT_ERROR": {
+      "ru": "$PALETTE_ERROR$Не удалось выдать ранг. Обратитесь в поддержку.",
+      "en": "$PALETTE_ERROR$Could not grant the rank. Please contact support."
+    },
+    "RANK_REWARD": {
+      "ru": "%0 <reset>$PALETTE_MAIN$на <reset>$PALETTE_ACCENT$%1",
+      "en": "%0 <reset>$PALETTE_MAIN$on <reset>$PALETTE_ACCENT$%1"
+    },
+    "RANKS_BOX": {
+      "ru": "$PALETTE_ACCENT$Бокс с привилегиями <reset>$PALETTE_SECONDARY$(от <reset><yellow>GOLD <reset>$PALETTE_SECONDARY$до <reset>$PALETTE_SUCCESS$EMERALD<reset>$PALETTE_SECONDARY$)",
+      "en": "$PALETTE_ACCENT$Ranks Box <reset>$PALETTE_SECONDARY$(from <reset><yellow>GOLD <reset>$PALETTE_SECONDARY$to <reset>$PALETTE_SUCCESS$EMERALD<reset>$PALETTE_SECONDARY$)"
+    },
+    "RANKS_BOX_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_MAIN$Открывая этот <reset>$PALETTE_ACCENT$бокс с привилегиями<reset>$PALETTE_MAIN$, у вас есть шанс",
+        "$PALETTE_MAIN$получить <reset>$PALETTE_ACCENT$любую <reset>$PALETTE_MAIN$привилегию от <reset><yellow>GOLD <reset>$PALETTE_MAIN$до <reset>$PALETTE_SUCCESS$EMERALD",
+        "",
+        "$PALETTE_SECONDARY$Привилегии предоставляют доступ к новым возможностям,",
+        "$PALETTE_SECONDARY$уникальным функциям на сервере и различным бонусам.",
+        "",
+        "$PALETTE_ERROR$Если выпавшая награда у вас уже есть,",
+        "$PALETTE_ERROR$она не пропадёт — вместо неё вы получите <reset>$PALETTE_VALUE$золото<reset>$PALETTE_ERROR$.",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы открыть бокс"
+      ],
+      "en": [
+        "",
+        "$PALETTE_MAIN$Opening this <reset>$PALETTE_ACCENT$ranks box<reset>$PALETTE_MAIN$ gives you a chance",
+        "$PALETTE_MAIN$to get <reset>$PALETTE_ACCENT$any <reset>$PALETTE_MAIN$privilege from <reset><yellow>GOLD <reset>$PALETTE_MAIN$to <reset>$PALETTE_SUCCESS$EMERALD",
+        "",
+        "$PALETTE_SECONDARY$Privileges grant access to new features,",
+        "$PALETTE_SECONDARY$unique server functions, and various bonuses.",
+        "",
+        "$PALETTE_ERROR$If the reward you received is already yours,",
+        "$PALETTE_ERROR$it won’t be lost — instead, you will get <reset>$PALETTE_VALUE$gold<reset>$PALETTE_ERROR$.",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to open the box"
+      ]
+    },
+    "RANKS_BOX_NAME": {
+      "ru": "$PALETTE_ACCENT$<b>БОКС С ПРИВИЛЕГИЯМИ <reset><yellow><b>%0",
+      "en": "$PALETTE_ACCENT$<b>RANKS BOX <reset><yellow><b>%0"
+    },
+    "RARITY_COMMON": {
+      "ru": "<yellow>Обычный",
+      "en": "<yellow>Common"
+    },
+    "RARITY_EPIC": {
+      "ru": "<light_purple>Эпический",
+      "en": "<light_purple>Epic"
+    },
+    "RARITY_LEGENDARY": {
+      "ru": "$PALETTE_VALUE$Легендарный",
+      "en": "$PALETTE_VALUE$Legendary"
+    },
+    "RARITY_NONE": {
+      "ru": "Никакой",
+      "en": "None"
+    },
+    "RARITY_RARE": {
+      "ru": "$PALETTE_ACCENT$Редкий",
+      "en": "<dark_green>Rare"
+    },
+    "RARITY_SELECTOR_GUI": {
+      "ru": "Выбор редкости бокса",
+      "en": "Box rarity selection"
+    },
+    "RARITY_SELECTOR_GUI_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Выберите редкость бокса, который вы хотите открыть.",
+        "$PALETTE_SECONDARY$Чем выше редкость, тем ценнее награды",
+        "",
+        "$PALETTE_MAIN$◈ <reset>$PALETTE_SECONDARY$Категория редкости: %0",
+        "",
+        "$PALETTE_SECONDARY$Стоимость: <reset>$PALETTE_VALUE$%1 %2",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы приобрести"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$Select the rarity of the box you want to open",
+        "$PALETTE_SECONDARY$The higher the rarity, the more valuable the rewards",
+        "",
+        "$PALETTE_MAIN$◈ <reset>$PALETTE_SECONDARY$Rarity category: %0",
+        "",
+        "$PALETTE_SECONDARY$Cost: <reset>$PALETTE_VALUE$%1 %2",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to purchase"
+      ]
+    },
+    "RECEIVED": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$Вы получили %1 <reset>$PALETTE_MAIN$с типом редкости %0",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$You received %1 <reset>$PALETTE_MAIN$of rarity %0"
+    },
+    "RECEIVED_MULTIPLE": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$Вы получили <reset><light_purple>x%2<reset>$PALETTE_MAIN$ %1 <reset>$PALETTE_MAIN$с типом редкости %0",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_MAIN$You received <reset><light_purple>x%2<reset>$PALETTE_MAIN$ %1 <reset>$PALETTE_MAIN$of rarity %0"
+    },
+    "SHOP_ITEM_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Покупайте уникальные боксы, наполненные",
+        "$PALETTE_SECONDARY$редкими и ценными наградами.",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы открыть меню покупки"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$Buy unique boxes filled with",
+        "$PALETTE_SECONDARY$rare and valuable rewards.",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to open the purchase menu"
+      ]
+    },
+    "SHOP_ITEM_NAME": {
+      "ru": "$PALETTE_ACCENT$Покупка боксов",
+      "en": "$PALETTE_ACCENT$Purchase Boxes"
+    },
+    "TIMEOUT_RETURNED": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Время на открытие истекло. Ваш %0 <reset>$PALETTE_ERROR$был возвращен.",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Box opening time expired. Your %0 <reset>$PALETTE_ERROR$has been returned."
+    },
+    "TYPE_EXPERIENCE": {
+      "ru": "$PALETTE_ACCENT$<b>Бокс с опытом",
+      "en": "$PALETTE_ACCENT$<b>Experience Box"
+    },
+    "TYPE_GAME_COSMETIC": {
+      "ru": "$PALETTE_ACCENT$<b>Игровой бокс",
+      "en": "$PALETTE_ACCENT$<b>Game Box"
+    },
+    "TYPE_GOLD": {
+      "ru": "$PALETTE_ACCENT$<b>Бокс с золотом",
+      "en": "$PALETTE_ACCENT$<b>Gold Box"
+    },
+    "TYPE_LOBBY_COSMETIC": {
+      "ru": "$PALETTE_ACCENT$<b>Косметический бокс",
+      "en": "$PALETTE_ACCENT$<b>Cosmetic Box"
+    },
+    "TYPE_RANKS": {
+      "ru": "$PALETTE_ACCENT$<b>Бокс с привилегиями",
+      "en": "$PALETTE_ACCENT$<b>Ranks Box"
+    },
+    "TYPE_SKYWARS_COSMETIC": {
+      "ru": "$PALETTE_ACCENT$Бокс с косметикой SkyWars",
+      "en": "$PALETTE_ACCENT$SkyWars Cosmetics Box"
+    },
+    "TYPE_SKYWARS_KITS": {
+      "ru": "$PALETTE_ACCENT$Бокс с наборами: SKYWARS",
+      "en": "$PALETTE_ACCENT$Kits Box: SKYWARS"
+    },
+    "TYPE_SKYWARS_PERKS": {
+      "ru": "$PALETTE_ACCENT$Бокс с перками: SKYWARS",
+      "en": "$PALETTE_ACCENT$Perks Box: SKYWARS"
+    },
+    "TYPE_TITLES": {
+      "ru": "$PALETTE_ACCENT$<b>Бокс с титулами",
+      "en": "$PALETTE_ACCENT$<b>Title Box"
+    },
+    "UNAVAILABLE_ON_SERVER": {
+      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Вы не можете открыть этот бокс на этом сервере",
+      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$You cannot open this box on this server"
+    },
+    "UNAVAILABLE_ON_SERVER_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Внутри этого бокса скрыты особые предметы, но для того,",
+        "$PALETTE_SECONDARY$чтобы открыть его, тебе нужно перейти в лобби режима: <reset>$PALETTE_ACCENT$%0"
+      ],
+      "en": [
+        "",
+        "$PALETTE_SECONDARY$This box contains special items, but to open it,",
+        "$PALETTE_SECONDARY$you need to go to the lobby of the mode: <reset>$PALETTE_ACCENT$%0"
+      ]
+    },
+    "UNAVAILABLE_ON_SERVER_NAME": {
+      "ru": "$PALETTE_ERROR$Недоступный бокс",
+      "en": "$PALETTE_ERROR$Unavailable Box"
+    },
+    "WIKI_CHANCES": {
+      "ru": "$PALETTE_ACCENT$О шансах"
+    },
+    "WIKI_GUI": {
+      "ru": "Справочник о системе боксов"
+    },
+    "WIKI_HOW_TO_GET": {
+      "ru": "$PALETTE_ACCENT$Как получить боксы?"
+    },
+    "WIKI_HOW_TO_GET_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Играя в мини-игры, вы зарабатываете <reset><dark_green>монеты<reset>$PALETTE_SECONDARY$.",
+        "$PALETTE_SECONDARY$За них можно приобрести бокс",
+        "$PALETTE_SECONDARY$или купить его за <reset>$PALETTE_VALUE$золото<reset>$PALETTE_SECONDARY$.",
+        "",
+        "$PALETTE_SECONDARY$А если удача на вашей стороне —",
+        "$PALETTE_SECONDARY$бокс может выпасть в конце игры",
+        "$PALETTE_SECONDARY$с определённым шансом.",
+        ""
+      ]
+    },
+    "WIKI_HOW_TO_OPEN": {
+      "ru": "$PALETTE_ACCENT$Как их открывать?"
+    },
+    "WIKI_HOW_TO_OPEN_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Сначала вы должны приобрести бокс",
+        "$PALETTE_SECONDARY$или получить его с определённым шансом.",
+        "",
+        "$PALETTE_SECONDARY$После этого его можно открыть прямо здесь,",
+        "$PALETTE_SECONDARY$в лобби. Но есть особые боксы —",
+        "$PALETTE_ACCENT$игровые боксы<reset>$PALETTE_SECONDARY$, которые открываются",
+        "$PALETTE_SECONDARY$только в игровых лобби режимов.",
+        ""
+      ]
+    },
+    "WIKI_WHAT_IS_THIS": {
+      "ru": "$PALETTE_ACCENT$О боксах"
+    },
+    "WIKI_WHAT_IS_THIS_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_SECONDARY$Боксы — это <reset>$PALETTE_ACCENT$ключ к наградам<reset>$PALETTE_SECONDARY$,",
+        "$PALETTE_SECONDARY$способ получить что-то особенное.",
+        "",
+        "$PALETTE_SECONDARY$Они могут быть куплены за валюту",
+        "$PALETTE_SECONDARY$или добыты <reset>$PALETTE_ACCENT$в играх<reset>$PALETTE_SECONDARY$ с шансом.",
+        "",
+        "$PALETTE_SECONDARY$У каждого бокса — своя ценность,",
+        "$PALETTE_SECONDARY$редкость и набор сокровищ.",
+        ""
+      ]
+    }
+  }
+}
