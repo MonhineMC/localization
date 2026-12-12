@@ -26,9 +26,9 @@
       "ua": "<aqua>Натисніть, щоб купити"
     },
     "CONFIRM": {
-      "ru": "<yellow>Нажмите ещё раз, чтобы подтвердить покупку",
-      "en": "<yellow>Click again to confirm your purchase",
-      "ua": "<yellow>Натисніть ще раз, щоб підтвердити покупку"
+      "ru": "Купить титул?",
+      "en": "Buy title?",
+      "ua": "Купити титул?"
     },
     "DONATE_ONLY": {
       "ru": "<light_purple>Доступен только за донат",
