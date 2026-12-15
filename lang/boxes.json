@@ -32,6 +32,11 @@
       "ru": "$PALETTE_ACCENT$<b>Боксы",
       "en": "$PALETTE_ACCENT$<b>Boxes"
     },
+    "DUPLICATE_COINS": {
+      "ru": "$PALETTE_MAIN$У вас уже есть этот гаджет. Вы получили $PALETTE_VALUE$%0<reset>$PALETTE_MAIN$.",
+      "en": "$PALETTE_MAIN$You already own this gadget. You received $PALETTE_VALUE$%0<reset>$PALETTE_MAIN$.",
+      "ua": "$PALETTE_MAIN$У вас уже є цей гаджет. Ви отримали $PALETTE_VALUE$%0<reset>$PALETTE_MAIN$."
+    },
     "DUPLICATE_GOLD": {
       "ru": "$PALETTE_MAIN$Поскольку у вас уже есть это, вы получаете <reset>$PALETTE_VALUE$%0<reset>$PALETTE_MAIN$.",
       "en": "$PALETTE_MAIN$Since you already have this, you receive <reset>$PALETTE_VALUE$%0<reset>$PALETTE_MAIN$."
@@ -39,6 +44,39 @@
     "ERROR_OCCURRED": {
       "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Не удалось выполнить операцию с боксом.",
       "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Could not complete the box operation."
+    },
+    "GADGETS_BOX": {
+      "ru": "$PALETTE_ACCENT$Бокс с гаджетами",
+      "en": "$PALETTE_ACCENT$Gadget Box",
+      "ua": "$PALETTE_ACCENT$Бокс із гаджетами"
+    },
+    "GADGETS_BOX_NAME": {
+      "ru": "$PALETTE_ACCENT$<b>БОКС С ГАДЖЕТАМИ <reset>$PALETTE_VALUE$%0",
+      "en": "$PALETTE_ACCENT$<b>GADGET BOX <reset>$PALETTE_VALUE$%0",
+      "ua": "$PALETTE_ACCENT$<b>БОКС ІЗ ГАДЖЕТАМИ <reset>$PALETTE_VALUE$%0"
+    },
+    "GADGETS_BOX_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_MAIN$Случайный гаджет, доступный вашему рангу и уровню.",
+        "$PALETTE_SECONDARY$За повторный гаджет вы получите монеты.",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы открыть бокс"
+      ],
+      "en": [
+        "",
+        "$PALETTE_MAIN$A random gadget available for your rank and level.",
+        "$PALETTE_SECONDARY$Duplicate gadgets award coins.",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to open the box"
+      ],
+      "ua": [
+        "",
+        "$PALETTE_MAIN$Випадковий гаджет, доступний за вашим рангом і рівнем.",
+        "$PALETTE_SECONDARY$За повторний гаджет ви отримаєте монети.",
+        "",
+        "$PALETTE_SUCCESS$▸ Натисніть, щоб відкрити бокс"
+      ]
     },
     "LEFT_TIME": {
       "ru": "У вас есть ещё <reset>$PALETTE_ACCENT$%0 секунд <reset>$PALETTE_MAIN$до выбора",
@@ -87,8 +125,9 @@
       "en": "$PALETTE_ERROR$You have no available box slots"
     },
     "NOT_ENOUGH_COINS": {
-      "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$На вашем игровом аккаунте недостаточно <reset><dark_green>монет<reset>$PALETTE_ERROR$ для приобретения данного бокса. <reset>$PALETTE_VALUE$Золото <reset>$PALETTE_ERROR$можно конвертировать в <reset><dark_green>монеты режима<reset>$PALETTE_ERROR$, а так же монеты можно зарабатывать во время игры и выполнения квестов",
-      "en": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Your game account does not have enough <reset><dark_green>coins<reset>$PALETTE_ERROR$ to purchase this box. <reset>$PALETTE_VALUE$Gold <reset>$PALETTE_ERROR$can be converted into <reset><dark_green>mode coins<reset>$PALETTE_ERROR$, and coins can also be earned while playing and completing quests"
+      "ru": "$PALETTE_ERROR$Недостаточно монет для покупки бокса.",
+      "en": "$PALETTE_ERROR$You do not have enough coins to buy this box.",
+      "ua": "$PALETTE_ERROR$Недостатньо монет для купівлі боксу."
     },
     "NOT_ENOUGH_GOLD": {
       "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$На вашем игровом аккаунте недостаточно <reset>$PALETTE_VALUE$золота<reset>$PALETTE_ERROR$ для приобретения данного бокса.",
@@ -107,6 +146,11 @@
         "",
         "$PALETTE_ERROR$This box cannot be purchased"
       ]
+    },
+    "NO_ELIGIBLE_REWARDS": {
+      "ru": "$PALETTE_ERROR$В этом боксе сейчас нет доступных вам наград.",
+      "en": "$PALETTE_ERROR$This box currently has no rewards you can receive.",
+      "ua": "$PALETTE_ERROR$У цьому боксі зараз немає доступних вам нагород."
     },
     "OPEN_ANIMATION_HOLOGRAM_TITLE": {
       "ru": "$PALETTE_VALUE$<b>НАЖМИ",
@@ -357,8 +401,9 @@
       "en": "$PALETTE_ACCENT$<b>Gold Box"
     },
     "TYPE_LOBBY_COSMETIC": {
-      "ru": "$PALETTE_ACCENT$<b>Косметический бокс",
-      "en": "$PALETTE_ACCENT$<b>Cosmetic Box"
+      "ru": "$BOX_GADGETS_BOX$",
+      "en": "$BOX_GADGETS_BOX$",
+      "ua": "$BOX_GADGETS_BOX$"
     },
     "TYPE_RANKS": {
       "ru": "$PALETTE_ACCENT$<b>Бокс с привилегиями",
@@ -379,6 +424,44 @@
     "TYPE_TITLES": {
       "ru": "$PALETTE_ACCENT$<b>Бокс с титулами",
       "en": "$PALETTE_ACCENT$<b>Title Box"
+    },
+    "REWARD_FAILED_RETURNED": {
+      "ru": "$PALETTE_ERROR$Не удалось выдать награду. Бокс возвращён.",
+      "en": "$PALETTE_ERROR$The reward could not be granted. Your box was returned.",
+      "ua": "$PALETTE_ERROR$Не вдалося видати нагороду. Бокс повернуто."
+    },
+    "TITLES_BOX": {
+      "ru": "$PALETTE_ACCENT$Бокс с титулами",
+      "en": "$PALETTE_ACCENT$Title Box",
+      "ua": "$PALETTE_ACCENT$Бокс із титулами"
+    },
+    "TITLES_BOX_NAME": {
+      "ru": "$PALETTE_ACCENT$<b>БОКС С ТИТУЛАМИ <reset>$PALETTE_VALUE$%0",
+      "en": "$PALETTE_ACCENT$<b>TITLE BOX <reset>$PALETTE_VALUE$%0",
+      "ua": "$PALETTE_ACCENT$<b>БОКС ІЗ ТИТУЛАМИ <reset>$PALETTE_VALUE$%0"
+    },
+    "TITLES_BOX_LORE": {
+      "ru": [
+        "",
+        "$PALETTE_MAIN$Случайный титул из обычного каталога.",
+        "$PALETTE_SECONDARY$За повторный титул вы получите золото.",
+        "",
+        "$PALETTE_SUCCESS$▸ Нажмите, чтобы открыть бокс"
+      ],
+      "en": [
+        "",
+        "$PALETTE_MAIN$A random title from the regular catalog.",
+        "$PALETTE_SECONDARY$Duplicate titles award gold.",
+        "",
+        "$PALETTE_SUCCESS$▸ Click to open the box"
+      ],
+      "ua": [
+        "",
+        "$PALETTE_MAIN$Випадковий титул зі звичайного каталогу.",
+        "$PALETTE_SECONDARY$За повторний титул ви отримаєте золото.",
+        "",
+        "$PALETTE_SUCCESS$▸ Натисніть, щоб відкрити бокс"
+      ]
     },
     "UNAVAILABLE_ON_SERVER": {
       "ru": "$PALETTE_ACCENT$<b>Boxes <reset><dark_gray>▶ <reset>$PALETTE_ERROR$Вы не можете открыть этот бокс на этом сервере",
