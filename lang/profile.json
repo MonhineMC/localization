@@ -1,0 +1,299 @@
+{
+  "PROFILE": {
+    "TITLE": {
+      "ru": "$PALETTE_ACCENT$Личный профиль",
+      "en": "$PALETTE_ACCENT$Your profile",
+      "ua": "$PALETTE_ACCENT$Особистий профіль"
+    },
+    "PLAYER": {
+      "ru": "$PALETTE_ACCENT$<player>",
+      "en": "$PALETTE_ACCENT$<player>",
+      "ua": "$PALETTE_ACCENT$<player>"
+    },
+    "BACK": {
+      "ru": "$PALETTE_SECONDARY$Назад в профиль",
+      "en": "$PALETTE_SECONDARY$Back to profile",
+      "ua": "$PALETTE_SECONDARY$Назад до профілю"
+    },
+    "RANK": {
+      "ru": "$PALETTE_MAIN$Ранг: <rank>",
+      "en": "$PALETTE_MAIN$Rank: <rank>",
+      "ua": "$PALETTE_MAIN$Ранг: <rank>"
+    },
+    "RANK_EXPIRATION": {
+      "ru": "$PALETTE_SECONDARY$Действует до $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Expires on $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Діє до $PALETTE_VALUE$%s"
+    },
+    "BALANCE": {
+      "ru": "$PALETTE_ACCENT$Баланс",
+      "en": "$PALETTE_ACCENT$Balance",
+      "ua": "$PALETTE_ACCENT$Баланс"
+    },
+    "COINS": {
+      "ru": "$PALETTE_MAIN$Монеты: $PALETTE_VALUE$%s",
+      "en": "$PALETTE_MAIN$Coins: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_MAIN$Монети: $PALETTE_VALUE$%s"
+    },
+    "GOLD": {
+      "ru": "$PALETTE_MAIN$Золото: $PALETTE_VALUE$%s",
+      "en": "$PALETTE_MAIN$Gold: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_MAIN$Золото: $PALETTE_VALUE$%s"
+    },
+    "LEVEL": {
+      "ru": "$PALETTE_MAIN$Уровень: $PALETTE_VALUE$%s",
+      "en": "$PALETTE_MAIN$Level: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_MAIN$Рівень: $PALETTE_VALUE$%s"
+    },
+    "EXPERIENCE": {
+      "ru": "$PALETTE_MAIN$Всего опыта: $PALETTE_VALUE$%s",
+      "en": "$PALETTE_MAIN$Total XP: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_MAIN$Усього досвіду: $PALETTE_VALUE$%s"
+    },
+    "PROGRESS": {
+      "ru": "$PALETTE_SECONDARY$Прогресс до следующего уровня: $PALETTE_VALUE$%s/%s XP",
+      "en": "$PALETTE_SECONDARY$Next level: $PALETTE_VALUE$%s/%s XP",
+      "ua": "$PALETTE_SECONDARY$Поступ до наступного рівня: $PALETTE_VALUE$%s/%s XP"
+    },
+    "PROGRESS_FILLED": {
+      "ru": "$PALETTE_ACCENT$%s",
+      "en": "$PALETTE_ACCENT$%s",
+      "ua": "$PALETTE_ACCENT$%s"
+    },
+    "PROGRESS_EMPTY": {
+      "ru": "$PALETTE_SECONDARY$%s",
+      "en": "$PALETTE_SECONDARY$%s",
+      "ua": "$PALETTE_SECONDARY$%s"
+    },
+    "TIME": {
+      "ru": "$PALETTE_ACCENT$Наигранное время",
+      "en": "$PALETTE_ACCENT$Time played",
+      "ua": "$PALETTE_ACCENT$Награний час"
+    },
+    "TIME_DISPLAY": {
+      "ru": "$PALETTE_MAIN$В игре: $PALETTE_VALUE$%s д. %s ч. %s мин.",
+      "en": "$PALETTE_MAIN$Playtime: $PALETTE_VALUE$%s d %s h %s min",
+      "ua": "$PALETTE_MAIN$У грі: $PALETTE_VALUE$%s д. %s год. %s хв."
+    },
+    "TIME_LOADING": {
+      "ru": "$PALETTE_SECONDARY$Загружаем наигранное время…",
+      "en": "$PALETTE_SECONDARY$Loading playtime…",
+      "ua": "$PALETTE_SECONDARY$Завантажуємо награний час…"
+    },
+    "TIME_ERROR": {
+      "ru": "$PALETTE_WARNING$Не удалось загрузить наигранное время.",
+      "en": "$PALETTE_WARNING$Could not load playtime.",
+      "ua": "$PALETTE_WARNING$Не вдалося завантажити награний час."
+    },
+    "TITLES": {
+      "ru": "$PALETTE_ACCENT$Титулы",
+      "en": "$PALETTE_ACCENT$Titles",
+      "ua": "$PALETTE_ACCENT$Титули"
+    },
+    "TITLE_COUNT": {
+      "ru": "$PALETTE_SECONDARY$Открыто: $PALETTE_VALUE$%s из %s",
+      "en": "$PALETTE_SECONDARY$Unlocked: $PALETTE_VALUE$%s of %s",
+      "ua": "$PALETTE_SECONDARY$Відкрито: $PALETTE_VALUE$%s з %s"
+    },
+    "COSMETICS": {
+      "ru": "$PALETTE_ACCENT$Косметика",
+      "en": "$PALETTE_ACCENT$Cosmetics",
+      "ua": "$PALETTE_ACCENT$Косметика"
+    },
+    "SETTINGS": {
+      "ru": "$PALETTE_ACCENT$Настройки хаба",
+      "en": "$PALETTE_ACCENT$Hub settings",
+      "ua": "$PALETTE_ACCENT$Налаштування хаба"
+    },
+    "REWARDS": {
+      "ru": "$PALETTE_ACCENT$Награды за уровни",
+      "en": "$PALETTE_ACCENT$Level rewards",
+      "ua": "$PALETTE_ACCENT$Нагороди за рівні"
+    },
+    "REWARDS_UNAVAILABLE": {
+      "ru": "$PALETTE_SECONDARY$Награды за уровни пока недоступны.",
+      "en": "$PALETTE_SECONDARY$Level rewards are currently unavailable.",
+      "ua": "$PALETTE_SECONDARY$Нагороди за рівні поки недоступні."
+    },
+    "STATS": {
+      "ru": "$PALETTE_ACCENT$Моя статистика",
+      "en": "$PALETTE_ACCENT$My stats",
+      "ua": "$PALETTE_ACCENT$Моя статистика"
+    },
+    "STATS_NPC_ACTION": {
+      "ru": "$PALETTE_SECONDARY$Нажми, чтобы посмотреть статистику",
+      "en": "$PALETTE_SECONDARY$Click to view your stats",
+      "ua": "$PALETTE_SECONDARY$Натисни, щоб переглянути статистику"
+    },
+    "HELP": {
+      "ru": "$PALETTE_ACCENT$Помощь",
+      "en": "$PALETTE_ACCENT$Help",
+      "ua": "$PALETTE_ACCENT$Допомога"
+    },
+    "LANGUAGE": {
+      "ru": "$PALETTE_ACCENT$Язык",
+      "en": "$PALETTE_ACCENT$Language",
+      "ua": "$PALETTE_ACCENT$Мова"
+    },
+    "LANGUAGE_NAME": {
+      "ru": "$PALETTE_ACCENT$%s",
+      "en": "$PALETTE_ACCENT$%s",
+      "ua": "$PALETTE_ACCENT$%s"
+    },
+    "LANGUAGE_CURRENT": {
+      "ru": "$PALETTE_SECONDARY$Текущий язык: $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Current language: $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Поточна мова: $PALETTE_VALUE$%s"
+    },
+    "LANGUAGE_SELECTED": {
+      "ru": "$PALETTE_SUCCESS$Выбран",
+      "en": "$PALETTE_SUCCESS$Selected",
+      "ua": "$PALETTE_SUCCESS$Вибрано"
+    },
+    "LANGUAGE_CHOOSE": {
+      "ru": "$PALETTE_SECONDARY$Нажми, чтобы выбрать язык",
+      "en": "$PALETTE_SECONDARY$Click to select this language",
+      "ua": "$PALETTE_SECONDARY$Натисни, щоб вибрати мову"
+    },
+    "LANGUAGE_CHANGED": {
+      "ru": "$PALETTE_SUCCESS$Язык изменён на %s.",
+      "en": "$PALETTE_SUCCESS$Language changed to %s.",
+      "ua": "$PALETTE_SUCCESS$Мову змінено на %s."
+    },
+    "SOCIAL": {
+      "ru": "$PALETTE_ACCENT$Социальные настройки",
+      "en": "$PALETTE_ACCENT$Social settings",
+      "ua": "$PALETTE_ACCENT$Соціальні налаштування"
+    },
+    "SOCIAL_UNAVAILABLE": {
+      "ru": "$PALETTE_SECONDARY$Социальные настройки пока недоступны.",
+      "en": "$PALETTE_SECONDARY$Social settings are currently unavailable.",
+      "ua": "$PALETTE_SECONDARY$Соціальні налаштування поки недоступні."
+    },
+    "SETTING_FLIGHT": {
+      "ru": "$PALETTE_MAIN$Полёт в хабе",
+      "en": "$PALETTE_MAIN$Flight in the hub",
+      "ua": "$PALETTE_MAIN$Політ у хабі"
+    },
+    "SETTING_HIDE_PLAYERS": {
+      "ru": "$PALETTE_MAIN$Скрывать игроков",
+      "en": "$PALETTE_MAIN$Hide players",
+      "ua": "$PALETTE_MAIN$Приховувати гравців"
+    },
+    "SETTING_CHAT": {
+      "ru": "$PALETTE_MAIN$Локальный чат",
+      "en": "$PALETTE_MAIN$Local chat",
+      "ua": "$PALETTE_MAIN$Локальний чат"
+    },
+    "SETTING_SIDEBAR": {
+      "ru": "$PALETTE_MAIN$Боковая панель",
+      "en": "$PALETTE_MAIN$Sidebar",
+      "ua": "$PALETTE_MAIN$Бічна панель"
+    },
+    "SETTING_GLOWING": {
+      "ru": "$PALETTE_MAIN$Подсветка персонажа",
+      "en": "$PALETTE_MAIN$Player glow",
+      "ua": "$PALETTE_MAIN$Підсвічування персонажа"
+    },
+    "SETTING_PRIVATE_MESSAGES": {
+      "ru": "$PALETTE_MAIN$Личные сообщения",
+      "en": "$PALETTE_MAIN$Private messages",
+      "ua": "$PALETTE_MAIN$Особисті повідомлення"
+    },
+    "SETTING_FRIEND_REQUESTS": {
+      "ru": "$PALETTE_MAIN$Заявки в друзья",
+      "en": "$PALETTE_MAIN$Friend requests",
+      "ua": "$PALETTE_MAIN$Запити в друзі"
+    },
+    "SETTING_PARTY_REQUESTS": {
+      "ru": "$PALETTE_MAIN$Приглашения в группу",
+      "en": "$PALETTE_MAIN$Party invites",
+      "ua": "$PALETTE_MAIN$Запрошення до групи"
+    },
+    "SETTING_GUILD_REQUESTS": {
+      "ru": "$PALETTE_MAIN$Приглашения в гильдию",
+      "en": "$PALETTE_MAIN$Guild invites",
+      "ua": "$PALETTE_MAIN$Запрошення до гільдії"
+    },
+    "SETTING_SOCIAL_PROFILE": {
+      "ru": "$PALETTE_MAIN$Видимость соцсетей",
+      "en": "$PALETTE_MAIN$Social profile visibility",
+      "ua": "$PALETTE_MAIN$Видимість соцмереж"
+    },
+    "ENABLED": {
+      "ru": "$PALETTE_SUCCESS$Включено",
+      "en": "$PALETTE_SUCCESS$Enabled",
+      "ua": "$PALETTE_SUCCESS$Увімкнено"
+    },
+    "DISABLED": {
+      "ru": "$PALETTE_ERROR$Выключено",
+      "en": "$PALETTE_ERROR$Disabled",
+      "ua": "$PALETTE_ERROR$Вимкнено"
+    },
+    "REQUIRES_RANK": {
+      "ru": "$PALETTE_WARNING$Требуется ранг $PALETTE_VALUE$%s",
+      "en": "$PALETTE_WARNING$Requires $PALETTE_VALUE$%s $PALETTE_WARNING$rank",
+      "ua": "$PALETTE_WARNING$Потрібен ранг $PALETTE_VALUE$%s"
+    },
+    "LOADING": {
+      "ru": "$PALETTE_SECONDARY$Профиль загружается…",
+      "en": "$PALETTE_SECONDARY$Loading profile…",
+      "ua": "$PALETTE_SECONDARY$Профіль завантажується…"
+    },
+    "SAVE_ERROR": {
+      "ru": "$PALETTE_ERROR$Не удалось сохранить изменения. Попробуй ещё раз.",
+      "en": "$PALETTE_ERROR$Could not save your changes. Try again.",
+      "ua": "$PALETTE_ERROR$Не вдалося зберегти зміни. Спробуй ще раз."
+    },
+    "PLAYER_ONLY": {
+      "ru": "$PALETTE_WARNING$Эта команда доступна только игрокам.",
+      "en": "$PALETTE_WARNING$Only players can use this command.",
+      "ua": "$PALETTE_WARNING$Ця команда доступна лише гравцям."
+    },
+    "UNAVAILABLE": {
+      "ru": "$PALETTE_SECONDARY$Сейчас недоступно.",
+      "en": "$PALETTE_SECONDARY$Currently unavailable.",
+      "ua": "$PALETTE_SECONDARY$Наразі недоступно."
+    },
+    "HIDER_SHOW": {
+      "ru": "$PALETTE_ACCENT$Показать игроков",
+      "en": "$PALETTE_ACCENT$Show players",
+      "ua": "$PALETTE_ACCENT$Показати гравців"
+    },
+    "HIDER_HIDE": {
+      "ru": "$PALETTE_ACCENT$Скрыть игроков",
+      "en": "$PALETTE_ACCENT$Hide players",
+      "ua": "$PALETTE_ACCENT$Приховати гравців"
+    },
+    "HIDER_USE": {
+      "ru": "$PALETTE_SECONDARY$Нажми правой кнопкой мыши",
+      "en": "$PALETTE_SECONDARY$Right-click to switch",
+      "ua": "$PALETTE_SECONDARY$Натисни правою кнопкою миші"
+    },
+    "HIDER_COOLDOWN": {
+      "ru": "$PALETTE_WARNING$Можно переключить через $PALETTE_VALUE$%s с.",
+      "en": "$PALETTE_WARNING$You can switch again in $PALETTE_VALUE$%s s.",
+      "ua": "$PALETTE_WARNING$Можна перемкнути через $PALETTE_VALUE$%s с."
+    },
+    "CHAT_DISABLED": {
+      "ru": "$PALETTE_WARNING$Локальный чат отключён. Включи его в /settings.",
+      "en": "$PALETTE_WARNING$Local chat is disabled. Enable it in /settings.",
+      "ua": "$PALETTE_WARNING$Локальний чат вимкнено. Увімкни його в /settings."
+    },
+    "SIDEBAR_TITLE": {
+      "ru": "$PALETTE_ACCENT$Monhine",
+      "en": "$PALETTE_ACCENT$Monhine",
+      "ua": "$PALETTE_ACCENT$Monhine"
+    },
+    "JOIN_TITLE": {
+      "ru": "$PALETTE_ACCENT$Monhine",
+      "en": "$PALETTE_ACCENT$Monhine",
+      "ua": "$PALETTE_ACCENT$Monhine"
+    },
+    "JOIN_SUBTITLE": {
+      "ru": "$PALETTE_MAIN$Добро пожаловать в хаб",
+      "en": "$PALETTE_MAIN$Welcome to the hub",
+      "ua": "$PALETTE_MAIN$Ласкаво просимо до хаба"
+    }
+  }
+}
