@@ -1,0 +1,137 @@
+{
+  "TOP": {
+    "LEVEL": {
+      "HOLO": {
+        "ru": [
+          "$TOP_PALETTE_VALUE$§lТоп по уровню",
+          "$TOP_PALETTE_MAIN$По уровню на проекте"
+        ],
+        "en": [
+          "$TOP_PALETTE_VALUE$§lTop by level",
+          "$TOP_PALETTE_MAIN$By network level"
+        ],
+        "ua": [
+          "$TOP_PALETTE_VALUE$§lТоп за рівнем",
+          "$TOP_PALETTE_MAIN$За рівнем на проєкті"
+        ]
+      },
+      "UNIT": {
+        "ru": "$TOP_PALETTE_MAIN$ур.",
+        "en": "$TOP_PALETTE_MAIN$lvl",
+        "ua": "$TOP_PALETTE_MAIN$рів."
+      }
+    },
+    "MONEY": {
+      "HOLO": {
+        "ru": [
+          "$TOP_PALETTE_VALUE$§lТоп по балансу",
+          "$TOP_PALETTE_MAIN$По монетам на балансе"
+        ],
+        "en": [
+          "$TOP_PALETTE_VALUE$§lTop by balance",
+          "$TOP_PALETTE_MAIN$By current coin balance"
+        ],
+        "ua": [
+          "$TOP_PALETTE_VALUE$§lТоп за балансом",
+          "$TOP_PALETTE_MAIN$За монетами на балансі"
+        ]
+      }
+    },
+    "TIME": {
+      "HOLO": {
+        "ru": [
+          "$TOP_PALETTE_VALUE$§lТоп по времени",
+          "$TOP_PALETTE_MAIN$Наиграно $TOP_PALETTE_ACCENT$за всё время"
+        ],
+        "en": [
+          "$TOP_PALETTE_VALUE$§lTop by playtime",
+          "$TOP_PALETTE_ACCENT$All-time $TOP_PALETTE_MAIN$playtime"
+        ],
+        "ua": [
+          "$TOP_PALETTE_VALUE$§lТоп за часом",
+          "$TOP_PALETTE_MAIN$Зіграно $TOP_PALETTE_ACCENT$за весь час"
+        ]
+      }
+    },
+    "POSITION": {
+      "ru": "$TOP_PALETTE_VALUE$№%s",
+      "en": "$TOP_PALETTE_VALUE$#%s",
+      "ua": "$TOP_PALETTE_VALUE$№%s"
+    },
+    "NO_DATA": {
+      "ru": "$TOP_PALETTE_SECONDARY$§oМесто свободно",
+      "en": "$TOP_PALETTE_SECONDARY$§oOpen spot",
+      "ua": "$TOP_PALETTE_SECONDARY$§oМісце вільне"
+    },
+    "COINS": {
+      "ONE": {
+        "ru": "$TOP_PALETTE_MAIN$монета",
+        "en": "$TOP_PALETTE_MAIN$coin",
+        "ua": "$TOP_PALETTE_MAIN$монета"
+      },
+      "FEW": {
+        "ru": "$TOP_PALETTE_MAIN$монеты",
+        "en": "$TOP_PALETTE_MAIN$coins",
+        "ua": "$TOP_PALETTE_MAIN$монети"
+      },
+      "MANY": {
+        "ru": "$TOP_PALETTE_MAIN$монет",
+        "en": "$TOP_PALETTE_MAIN$coins",
+        "ua": "$TOP_PALETTE_MAIN$монет"
+      }
+    },
+    "HOURS": {
+      "ONE": {
+        "ru": "$TOP_PALETTE_MAIN$час",
+        "en": "$TOP_PALETTE_MAIN$hour",
+        "ua": "$TOP_PALETTE_MAIN$година"
+      },
+      "FEW": {
+        "ru": "$TOP_PALETTE_MAIN$часа",
+        "en": "$TOP_PALETTE_MAIN$hours",
+        "ua": "$TOP_PALETTE_MAIN$години"
+      },
+      "MANY": {
+        "ru": "$TOP_PALETTE_MAIN$часов",
+        "en": "$TOP_PALETTE_MAIN$hours",
+        "ua": "$TOP_PALETTE_MAIN$годин"
+      }
+    },
+    "PALETTE": {
+      "VALUE": {
+        "ru": "§x§f§f§d§3§6§b"
+      },
+      "MAIN": {
+        "ru": "§x§e§4§e§e§f§7"
+      },
+      "ACCENT": {
+        "ru": "§x§3§f§c§8§f§f"
+      },
+      "SECONDARY": {
+        "ru": "§x§8§f§a§4§b§8"
+      },
+      "SUCCESS": {
+        "ru": "§x§5§d§e§a§8§b"
+      }
+    }
+  },
+  "HOLO": {
+    "TOP": {
+      "MAIN": {
+        "ru": "$TOP_PALETTE_ACCENT$Нажмите, чтобы сменить топ",
+        "en": "$TOP_PALETTE_ACCENT$Click to switch leaderboards",
+        "ua": "$TOP_PALETTE_ACCENT$Натисніть, щоб змінити топ"
+      },
+      "UPDATE": {
+        "ru": "$TOP_PALETTE_SECONDARY$До обновления: $TOP_PALETTE_VALUE$%s",
+        "en": "$TOP_PALETTE_SECONDARY$Next refresh: $TOP_PALETTE_VALUE$%s",
+        "ua": "$TOP_PALETTE_SECONDARY$До оновлення: $TOP_PALETTE_VALUE$%s"
+      },
+      "UPDATE_NOW": {
+        "ru": "$TOP_PALETTE_SUCCESS$Топ обновлён",
+        "en": "$TOP_PALETTE_SUCCESS$Leaderboard updated",
+        "ua": "$TOP_PALETTE_SUCCESS$Топ оновлено"
+      }
+    }
+  }
+}
