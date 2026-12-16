@@ -1,0 +1,134 @@
+{
+  "REWARD": {
+    "LOADING": {
+      "ru": "$PALETTE_SECONDARY$Загружаем награды…",
+      "en": "$PALETTE_SECONDARY$Loading rewards…",
+      "ua": "$PALETTE_SECONDARY$Завантажуємо нагороди…"
+    },
+    "COINS": {
+      "ru": "$PALETTE_MAIN$Монеты $PALETTE_VALUE$×%s",
+      "en": "$PALETTE_MAIN$Coins $PALETTE_VALUE$×%s",
+      "ua": "$PALETTE_MAIN$Монети $PALETTE_VALUE$×%s"
+    },
+    "GOLD": {
+      "ru": "$PALETTE_MAIN$Золото $PALETTE_VALUE$×%s",
+      "en": "$PALETTE_MAIN$Gold $PALETTE_VALUE$×%s",
+      "ua": "$PALETTE_MAIN$Золото $PALETTE_VALUE$×%s"
+    },
+    "EXPERIENCE": {
+      "ru": "$PALETTE_MAIN$Опыт $PALETTE_VALUE$×%s",
+      "en": "$PALETTE_MAIN$Experience $PALETTE_VALUE$×%s",
+      "ua": "$PALETTE_MAIN$Досвід $PALETTE_VALUE$×%s"
+    },
+    "BOXES": {
+      "ru": "$PALETTE_MAIN$Боксы $PALETTE_VALUE$×%s $PALETTE_MAIN$%s",
+      "en": "$PALETTE_MAIN$Boxes $PALETTE_VALUE$×%s $PALETTE_MAIN$%s",
+      "ua": "$PALETTE_MAIN$Бокси $PALETTE_VALUE$×%s $PALETTE_MAIN$%s"
+    },
+    "RANK": {
+      "ru": "$PALETTE_MAIN$Ранг $PALETTE_VALUE$%s",
+      "en": "$PALETTE_MAIN$Rank $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_MAIN$Ранг $PALETTE_VALUE$%s"
+    },
+    "CLAIMED": {
+      "ru": "$PALETTE_SUCCESS$Ты получил награды",
+      "en": "$PALETTE_SUCCESS$You claimed your rewards",
+      "ua": "$PALETTE_SUCCESS$Ти отримав нагороди"
+    },
+    "ERROR": {
+      "ru": "$PALETTE_ERROR$Не удалось получить награду. Попробуй ещё раз.",
+      "en": "$PALETTE_ERROR$Could not claim the reward. Try again.",
+      "ua": "$PALETTE_ERROR$Не вдалося отримати нагороду. Спробуй ще раз."
+    },
+    "ALREADY_CLAIMED": {
+      "ru": "$PALETTE_SECONDARY$Награда уже получена",
+      "en": "$PALETTE_SECONDARY$Already claimed",
+      "ua": "$PALETTE_SECONDARY$Нагороду вже отримано"
+    },
+    "CLICK_TO_CLAIM": {
+      "ru": "$PALETTE_SUCCESS$Нажми, чтобы забрать награду",
+      "en": "$PALETTE_SUCCESS$Click to claim your reward",
+      "ua": "$PALETTE_SUCCESS$Натисни, щоб забрати нагороду"
+    },
+    "DAILY_TITLE": {
+      "ru": "$PALETTE_ACCENT$Ежедневные награды",
+      "en": "$PALETTE_ACCENT$Daily rewards",
+      "ua": "$PALETTE_ACCENT$Щоденні нагороди"
+    },
+    "DAILY_NPC_TITLE": {
+      "ru": "$PALETTE_ACCENT$Ежедневные награды",
+      "en": "$PALETTE_ACCENT$Daily rewards",
+      "ua": "$PALETTE_ACCENT$Щоденні нагороди"
+    },
+    "DAILY_NPC_ACTION": {
+      "ru": "$PALETTE_SECONDARY$Нажми, чтобы открыть календарь",
+      "en": "$PALETTE_SECONDARY$Click to open the rewards calendar",
+      "ua": "$PALETTE_SECONDARY$Натисни, щоб відкрити календар нагород"
+    },
+    "DAILY_BADGE": {
+      "ru": "$PALETTE_SUCCESS$Доступна награда за день %s",
+      "en": "$PALETTE_SUCCESS$Day %s reward available",
+      "ua": "$PALETTE_SUCCESS$Доступна нагорода за день %s"
+    },
+    "DAILY_NEXT": {
+      "ru": "$PALETTE_SUCCESS$День %s",
+      "en": "$PALETTE_SUCCESS$Day %s",
+      "ua": "$PALETTE_SUCCESS$День %s"
+    },
+    "DAILY_PAST": {
+      "ru": "$PALETTE_SECONDARY$День %s",
+      "en": "$PALETTE_SECONDARY$Day %s",
+      "ua": "$PALETTE_SECONDARY$День %s"
+    },
+    "DAILY_FUTURE": {
+      "ru": "$PALETTE_WARNING$День %s",
+      "en": "$PALETTE_WARNING$Day %s",
+      "ua": "$PALETTE_WARNING$День %s"
+    },
+    "DAILY_WAIT": {
+      "ru": "$PALETTE_SECONDARY$Можно забрать через $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Available in $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Можна забрати через $PALETTE_VALUE$%s"
+    },
+    "DAILY_LOCKED": {
+      "ru": "$PALETTE_SECONDARY$Дней до награды $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Days until available $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Днів до нагороди $PALETTE_VALUE$%s"
+    },
+    "DAILY_UNAVAILABLE": {
+      "ru": "$PALETTE_WARNING$Эта ежедневная награда пока недоступна.",
+      "en": "$PALETTE_WARNING$This daily reward is currently unavailable.",
+      "ua": "$PALETTE_WARNING$Ця щоденна нагорода поки недоступна."
+    },
+    "LEVEL_NAME": {
+      "ru": "$PALETTE_SUCCESS$Награда за уровень %s",
+      "en": "$PALETTE_SUCCESS$Level %s reward",
+      "ua": "$PALETTE_SUCCESS$Нагорода за рівень %s"
+    },
+    "LEVEL_LOCKED_NAME": {
+      "ru": "$PALETTE_SECONDARY$Награда за уровень %s",
+      "en": "$PALETTE_SECONDARY$Level %s reward",
+      "ua": "$PALETTE_SECONDARY$Нагорода за рівень %s"
+    },
+    "LEVEL_TOO_LOW": {
+      "ru": "$PALETTE_WARNING$Сначала достигни этого уровня.",
+      "en": "$PALETTE_WARNING$Reach this level first.",
+      "ua": "$PALETTE_WARNING$Спочатку досягни цього рівня."
+    },
+    "LEVEL_PREVIOUS": {
+      "ru": "$PALETTE_WARNING$Сначала забери предыдущие награды.",
+      "en": "$PALETTE_WARNING$Claim the earlier rewards first.",
+      "ua": "$PALETTE_WARNING$Спочатку забери попередні нагороди."
+    },
+    "LEVEL_UNAVAILABLE": {
+      "ru": "$PALETTE_WARNING$Эта награда за уровень пока недоступна.",
+      "en": "$PALETTE_WARNING$This level reward is currently unavailable.",
+      "ua": "$PALETTE_WARNING$Ця нагорода за рівень поки недоступна."
+    },
+    "LEVEL_NOTICE": {
+      "ru": "$PALETTE_SUCCESS$В профиле доступны награды за уровни.",
+      "en": "$PALETTE_SUCCESS$You have level rewards to claim in your profile.",
+      "ua": "$PALETTE_SUCCESS$У профілі доступні нагороди за рівні."
+    }
+  }
+}
