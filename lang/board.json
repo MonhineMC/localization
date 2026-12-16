@@ -1,0 +1,74 @@
+{
+  "BOARD": {
+    "DATETIME": {
+      "ru": "<gray>%s <dark_gray>%s",
+      "en": "<gray>%s <dark_gray>%s",
+      "ua": "<gray>%s <dark_gray>%s"
+    },
+    "SERVER": {
+      "ru": "<white>Сервер<gray>: <aqua>%s",
+      "en": "<white>Server<gray>: <aqua>%s",
+      "ua": "<white>Сервер<gray>: <aqua>%s"
+    },
+    "MODE": {
+      "ru": "<white>Режим<gray>: <aqua>%s",
+      "en": "<white>Mode<gray>: <aqua>%s",
+      "ua": "<white>Режим<gray>: <aqua>%s"
+    },
+    "GAME_MAP": {
+      "ru": "<white>Карта<gray>: <green>%s",
+      "en": "<white>Map<gray>: <green>%s",
+      "ua": "<white>Мапа<gray>: <green>%s"
+    },
+    "DISPLAY_NAME": {
+      "ru": "<aqua><bold>%s",
+      "en": "<aqua><bold>%s",
+      "ua": "<aqua><bold>%s"
+    },
+    "GROUP": {
+      "ru": "<white>Ранг<gray>: ",
+      "en": "<white>Rank<gray>: ",
+      "ua": "<white>Ранг<gray>: "
+    },
+    "MONEY": {
+      "ru": "<white>Монеты<gray>: <gold>%s",
+      "en": "<white>Coins<gray>: <gold>%s",
+      "ua": "<white>Монети<gray>: <gold>%s"
+    },
+    "GOLD": {
+      "ru": "<white>Золото<gray>: <yellow>%s",
+      "en": "<white>Gold<gray>: <yellow>%s",
+      "ua": "<white>Золото<gray>: <yellow>%s"
+    },
+    "EXPERIENCE": {
+      "ru": "<white>Опыт<gray>: <aqua>%s",
+      "en": "<white>Experience<gray>: <aqua>%s",
+      "ua": "<white>Досвід<gray>: <aqua>%s"
+    },
+    "LEVEL": {
+      "ru": "<white>Уровень<gray>: <light_purple>%s",
+      "en": "<white>Level<gray>: <light_purple>%s",
+      "ua": "<white>Рівень<gray>: <light_purple>%s"
+    },
+    "PROGRESS": {
+      "ru": "<white>Прогресс уровня<gray>:",
+      "en": "<white>Level progress<gray>:",
+      "ua": "<white>Прогрес рівня<gray>:"
+    },
+    "GLOBAL_ONLINE": {
+      "ru": "<white>Общий онлайн<gray>: <green>%s",
+      "en": "<white>Network online<gray>: <green>%s",
+      "ua": "<white>Загальний онлайн<gray>: <green>%s"
+    },
+    "HUB_ONLINE": {
+      "ru": "<white>В хабе<gray>: <green>%s",
+      "en": "<white>In the hub<gray>: <green>%s",
+      "ua": "<white>У хабі<gray>: <green>%s"
+    },
+    "WEBSITE": {
+      "ru": "<aqua>play.monhinemc.com",
+      "en": "<aqua>play.monhinemc.com",
+      "ua": "<aqua>play.monhinemc.com"
+    }
+  }
+}

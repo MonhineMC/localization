@@ -280,11 +280,6 @@
       "en": "$PALETTE_WARNING$Local chat is disabled. Enable it in /settings.",
       "ua": "$PALETTE_WARNING$Локальний чат вимкнено. Увімкни його в /settings."
     },
-    "SIDEBAR_TITLE": {
-      "ru": "$PALETTE_ACCENT$Monhine",
-      "en": "$PALETTE_ACCENT$Monhine",
-      "ua": "$PALETTE_ACCENT$Monhine"
-    },
     "JOIN_TITLE": {
       "ru": "$PALETTE_ACCENT$Monhine",
       "en": "$PALETTE_ACCENT$Monhine",
