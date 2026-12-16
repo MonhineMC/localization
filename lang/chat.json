@@ -1,5 +1,8 @@
 {
   "CHAT": {
+    "HUB": {
+      "ru": "<name> <gray>>></gray> <white><message>"
+    },
     "GLOBAL": {
       "ru": "<light_purple><b>G</b></light_purple> <dark_gray>|</dark_gray> <name> <gray>»</gray> <white><message>"
     },

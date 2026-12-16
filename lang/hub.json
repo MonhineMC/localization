@@ -1,0 +1,17 @@
+{
+  "LOBBY": {
+    "BOSSBAR": {
+      "MESSAGES": {
+        "ru": [
+          "<gradient:#52E6FF:#C19BFF><b>ГЛОБАЛЬНОЕ ОБНОВЛЕНИЕ ХАБА!</b></gradient> $PALETTE_VALUE$Попробуйте новое!"
+        ],
+        "en": [
+          "<gradient:#52E6FF:#C19BFF><b>MAJOR HUB UPDATE!</b></gradient> $PALETTE_VALUE$Try something new!"
+        ],
+        "ua": [
+          "<gradient:#52E6FF:#C19BFF><b>ГЛОБАЛЬНЕ ОНОВЛЕННЯ ХАБА!</b></gradient> $PALETTE_VALUE$Спробуйте нове!"
+        ]
+      }
+    }
+  }
+}

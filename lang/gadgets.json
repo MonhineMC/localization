@@ -7913,9 +7913,14 @@
       "ua": "$PALETTE_SECONDARY$Стріла телепортації"
     },
     "BOW_AMMO_SLOT_REQUIRED": {
-      "ru": "$PALETTE_WARNING$Освободите один слот инвентаря для стрелы телепортации.",
-      "en": "$PALETTE_WARNING$Free one inventory slot for the teleportation arrow.",
-      "ua": "$PALETTE_WARNING$Звільніть один слот інвентарю для стріли телепортації."
+      "ru": "$PALETTE_WARNING$Освободите верхний правый слот инвентаря для стрелы телепортации.",
+      "en": "$PALETTE_WARNING$Free the top-right slot of your inventory for the teleportation arrow.",
+      "ua": "$PALETTE_WARNING$Звільніть верхній правий слот інвентарю для стріли телепортації."
+    },
+    "BOW_HOTBAR_REQUIRED": {
+      "ru": "$PALETTE_WARNING$Освободите один слот на панели быстрого доступа для лука.",
+      "en": "$PALETTE_WARNING$Free one hotbar slot for the bow.",
+      "ua": "$PALETTE_WARNING$Звільніть один слот на панелі швидкого доступу для лука."
     },
     "BOW_COOLDOWN": {
       "ru": "$PALETTE_WARNING$Лук перезаряжается.",
