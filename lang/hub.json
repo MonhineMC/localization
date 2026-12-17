@@ -1,5 +1,39 @@
 {
   "HUB": {
+    "PARKOUR": {
+      "NPC": {
+        "TITLE": {
+          "ru": "<gradient:#51F4DB:#62B9FF><b>Бесконечный паркур</b></gradient>",
+          "en": "<gradient:#51F4DB:#62B9FF><b>Endless parkour</b></gradient>",
+          "ua": "<gradient:#51F4DB:#62B9FF><b>Нескінченний паркур</b></gradient>"
+        },
+        "ACTION": {
+          "ru": "$PALETTE_VALUE$Нажми на бегуна, чтобы начать",
+          "en": "$PALETTE_VALUE$Click the runner to start",
+          "ua": "$PALETTE_VALUE$Натисни на бігуна, щоб почати"
+        }
+      },
+      "SCORE": {
+        "ru": "$PALETTE_ACCENT$Паркур  $PALETTE_SECONDARY$•  $PALETTE_MAIN$Прыжки $PALETTE_VALUE$<b>%s</b>",
+        "en": "$PALETTE_ACCENT$Parkour  $PALETTE_SECONDARY$•  $PALETTE_MAIN$Jumps $PALETTE_VALUE$<b>%s</b>",
+        "ua": "$PALETTE_ACCENT$Паркур  $PALETTE_SECONDARY$•  $PALETTE_MAIN$Стрибки $PALETTE_VALUE$<b>%s</b>"
+      },
+      "FINISH": {
+        "ru": "$PALETTE_ACCENT$Паркур окончен! $PALETTE_MAIN$Успешных прыжков $PALETTE_VALUE$<b>%s</b>",
+        "en": "$PALETTE_ACCENT$Run complete! $PALETTE_MAIN$Successful jumps $PALETTE_VALUE$<b>%s</b>",
+        "ua": "$PALETTE_ACCENT$Паркур завершено! $PALETTE_MAIN$Вдалих стрибків $PALETTE_VALUE$<b>%s</b>"
+      },
+      "BUSY": {
+        "ru": "$PALETTE_WARNING$Сейчас ты не можешь начать паркур.",
+        "en": "$PALETTE_WARNING$You can’t start a parkour run right now.",
+        "ua": "$PALETTE_WARNING$Зараз ти не можеш почати паркур."
+      },
+      "UNAVAILABLE": {
+        "ru": "$PALETTE_WARNING$Не удалось подготовить трассу. Попробуй ещё раз.",
+        "en": "$PALETTE_WARNING$Couldn’t prepare the course. Please try again.",
+        "ua": "$PALETTE_WARNING$Не вдалося підготувати трасу. Спробуй ще раз."
+      }
+    },
     "HOTBAR": {
       "GAMES": {
         "NAME": {
