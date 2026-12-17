@@ -1,0 +1,188 @@
+{
+  "GAME_MENU": {
+    "TITLE": {
+      "ru": "Выбор игры",
+      "en": "Select a game",
+      "ua": "Вибір гри"
+    },
+    "LOBBY": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Главное лобби",
+        "en": "$PALETTE_ACCENT$Main lobby",
+        "ua": "$PALETTE_ACCENT$Головне лобі"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Вернись на спавн главного лобби."],
+        "en": ["$PALETTE_MAIN$Return to the main lobby spawn."],
+        "ua": ["$PALETTE_MAIN$Повернися на спавн головного лобі."]
+      }
+    },
+    "SHOP": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Магазин",
+        "en": "$PALETTE_ACCENT$Shop",
+        "ua": "$PALETTE_ACCENT$Магазин"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Узнай, какие привилегии", "$PALETTE_MAIN$доступны на сервере."],
+        "en": ["$PALETTE_MAIN$Browse the ranks and perks", "$PALETTE_MAIN$available on the server."],
+        "ua": ["$PALETTE_MAIN$Дізнайся, які привілеї", "$PALETTE_MAIN$доступні на сервері."]
+      },
+      "OPEN": {
+        "ru": "$PALETTE_VALUE$▶ Нажми, чтобы открыть магазин",
+        "en": "$PALETTE_VALUE$▶ Click to open the shop",
+        "ua": "$PALETTE_VALUE$▶ Натисни, щоб відкрити магазин"
+      },
+      "UNAVAILABLE": {
+        "ru": "$PALETTE_WARNING$Магазин сейчас недоступен.",
+        "en": "$PALETTE_WARNING$The shop is currently unavailable.",
+        "ua": "$PALETTE_WARNING$Магазин зараз недоступний."
+      }
+    },
+    "BEDWARS": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$BedWars",
+        "en": "$PALETTE_ACCENT$BedWars",
+        "ua": "$PALETTE_ACCENT$BedWars"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Защищай кровать своей команды", "$PALETTE_MAIN$и разрушай кровати соперников.", "$PALETTE_MAIN$Без кровати возродиться не получится."],
+        "en": ["$PALETTE_MAIN$Protect your team’s bed and break", "$PALETTE_MAIN$your opponents’ beds. Once your bed", "$PALETTE_MAIN$is gone, you can no longer respawn."],
+        "ua": ["$PALETTE_MAIN$Захищай ліжко своєї команди", "$PALETTE_MAIN$й руйнуй ліжка суперників.", "$PALETTE_MAIN$Без ліжка відродитися не вийде."]
+      }
+    },
+    "LUCKYWARS": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$LuckyWars",
+        "en": "$PALETTE_ACCENT$LuckyWars",
+        "ua": "$PALETTE_ACCENT$LuckyWars"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Ломай лаки-блоки на островах.", "$PALETTE_MAIN$Внутри может оказаться как редкий", "$PALETTE_MAIN$предмет, так и ловушка!"],
+        "en": ["$PALETTE_MAIN$Break lucky blocks on the islands.", "$PALETTE_MAIN$You might find a rare item", "$PALETTE_MAIN$or set off a trap!"],
+        "ua": ["$PALETTE_MAIN$Ламай лакі-блоки на островах.", "$PALETTE_MAIN$Усередині може бути як рідкісний", "$PALETTE_MAIN$предмет, так і пастка!"]
+      }
+    },
+    "HIDE_AND_SEEK": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Прятки",
+        "en": "$PALETTE_ACCENT$Hide and Seek",
+        "ua": "$PALETTE_ACCENT$Хованки"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Замаскируйся под блок и прячься", "$PALETTE_MAIN$до конца раунда или стань искателем", "$PALETTE_MAIN$и найди всех игроков."],
+        "en": ["$PALETTE_MAIN$Disguise yourself as a block and hide", "$PALETTE_MAIN$until time runs out, or become a seeker", "$PALETTE_MAIN$and track down every player."],
+        "ua": ["$PALETTE_MAIN$Замаскуйся під блок і ховайся", "$PALETTE_MAIN$до кінця раунду або стань шукачем", "$PALETTE_MAIN$і знайди всіх гравців."]
+      }
+    },
+    "ARCADE": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Аркады",
+        "en": "$PALETTE_ACCENT$Arcade Games",
+        "ua": "$PALETTE_ACCENT$Аркади"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Соревнуйся с друзьями в коротких", "$PALETTE_MAIN$мини-играх на ловкость и реакцию."],
+        "en": ["$PALETTE_MAIN$Test your reflexes against friends", "$PALETTE_MAIN$in a collection of quick minigames."],
+        "ua": ["$PALETTE_MAIN$Змагайся з друзями в коротких", "$PALETTE_MAIN$мінііграх на спритність і реакцію."]
+      }
+    },
+    "PARKOUR": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Паркур",
+        "en": "$PALETTE_ACCENT$Parkour",
+        "ua": "$PALETTE_ACCENT$Паркур"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Прыгай с платформы на платформу", "$PALETTE_MAIN$и доберись до финиша быстрее всех."],
+        "en": ["$PALETTE_MAIN$Jump from platform to platform", "$PALETTE_MAIN$and race to the finish."],
+        "ua": ["$PALETTE_MAIN$Стрибай із платформи на платформу", "$PALETTE_MAIN$й дістанься фінішу раніше за всіх."]
+      }
+    },
+    "KITPVP": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Kit PvP",
+        "en": "$PALETTE_ACCENT$Kit PvP",
+        "ua": "$PALETTE_ACCENT$Kit PvP"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Выбери набор снаряжения", "$PALETTE_MAIN$и сразись с игроками на арене."],
+        "en": ["$PALETTE_MAIN$Choose a kit and take on other", "$PALETTE_MAIN$players in the arena."],
+        "ua": ["$PALETTE_MAIN$Вибери набір спорядження", "$PALETTE_MAIN$та змагайся з гравцями на арені."]
+      }
+    },
+    "ANARCHY": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Анархия",
+        "en": "$PALETTE_ACCENT$Anarchy",
+        "ua": "$PALETTE_ACCENT$Анархія"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Выживай в открытом мире, строй", "$PALETTE_MAIN$тайную базу и береги свои ресурсы", "$PALETTE_MAIN$от других игроков."],
+        "en": ["$PALETTE_MAIN$Survive in an open world, build", "$PALETTE_MAIN$a hidden base and keep your supplies", "$PALETTE_MAIN$safe from other players."],
+        "ua": ["$PALETTE_MAIN$Виживай у відкритому світі, будуй", "$PALETTE_MAIN$таємну базу й бережи свої ресурси", "$PALETTE_MAIN$від інших гравців."]
+      }
+    },
+    "SKYBLOCK": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$SkyBlock",
+        "en": "$PALETTE_ACCENT$SkyBlock",
+        "ua": "$PALETTE_ACCENT$SkyBlock"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Начни с маленького острова в небе.", "$PALETTE_MAIN$Добывай ресурсы, строй фермы", "$PALETTE_MAIN$и расширяй свои владения."],
+        "en": ["$PALETTE_MAIN$Start on a small island in the sky.", "$PALETTE_MAIN$Gather resources, build farms", "$PALETTE_MAIN$and expand your island."],
+        "ua": ["$PALETTE_MAIN$Почни з маленького острова в небі.", "$PALETTE_MAIN$Збирай ресурси, будуй ферми", "$PALETTE_MAIN$й розширюй свої володіння."]
+      }
+    },
+    "SURVIVAL": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Выживание",
+        "en": "$PALETTE_ACCENT$Survival",
+        "ua": "$PALETTE_ACCENT$Виживання"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Исследуй мир, добывай ресурсы", "$PALETTE_MAIN$и строй дом вместе с друзьями."],
+        "en": ["$PALETTE_MAIN$Explore the world, gather resources", "$PALETTE_MAIN$and build a home with friends."],
+        "ua": ["$PALETTE_MAIN$Досліджуй світ, збирай ресурси", "$PALETTE_MAIN$та будуй дім разом із друзями."]
+      }
+    },
+    "CREATIVE": {
+      "NAME": {
+        "ru": "$PALETTE_ACCENT$Креатив",
+        "en": "$PALETTE_ACCENT$Creative",
+        "ua": "$PALETTE_ACCENT$Креатив"
+      },
+      "LORE": {
+        "ru": ["$PALETTE_MAIN$Включай полёт, выбирай блоки", "$PALETTE_MAIN$и воплощай свои идеи без ограничений."],
+        "en": ["$PALETTE_MAIN$Take flight, pick your blocks", "$PALETTE_MAIN$and build whatever you imagine."],
+        "ua": ["$PALETTE_MAIN$Увімкни політ, вибирай блоки", "$PALETTE_MAIN$й утілюй свої ідеї без обмежень."]
+      }
+    },
+    "ONLINE": {
+      "ru": "$PALETTE_SECONDARY$Сейчас играют $PALETTE_VALUE$%s",
+      "en": "$PALETTE_SECONDARY$Playing now $PALETTE_VALUE$%s",
+      "ua": "$PALETTE_SECONDARY$Зараз грають $PALETTE_VALUE$%s"
+    },
+    "JOIN": {
+      "ru": "$PALETTE_VALUE$▶ Нажми, чтобы играть",
+      "en": "$PALETTE_VALUE$▶ Click to play",
+      "ua": "$PALETTE_VALUE$▶ Натисни, щоб грати"
+    },
+    "JOIN_ALT": {
+      "ru": "$PALETTE_VALUE$   Нажми, чтобы играть",
+      "en": "$PALETTE_VALUE$   Click to play",
+      "ua": "$PALETTE_VALUE$   Натисни, щоб грати"
+    },
+    "UNAVAILABLE": {
+      "ru": "$PALETTE_WARNING$Сервер сейчас недоступен.",
+      "en": "$PALETTE_WARNING$This server is currently unavailable.",
+      "ua": "$PALETTE_WARNING$Сервер зараз недоступний."
+    },
+    "ALREADY_HERE": {
+      "ru": "$PALETTE_WARNING$Ты уже на этом сервере.",
+      "en": "$PALETTE_WARNING$You’re already on this server.",
+      "ua": "$PALETTE_WARNING$Ти вже на цьому сервері."
+    }
+  }
+}

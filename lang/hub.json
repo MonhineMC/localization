@@ -1,4 +1,37 @@
 {
+  "HUB": {
+    "HOTBAR": {
+      "GAMES": {
+        "NAME": {
+          "ru": "$PALETTE_ACCENT$Игровое меню",
+          "en": "$PALETTE_ACCENT$Game menu",
+          "ua": "$PALETTE_ACCENT$Ігрове меню"
+        },
+        "LORE": {
+          "ru": ["$PALETTE_MAIN$Выбери режим и присоединяйся к игре.", "", "$PALETTE_VALUE$ПКМ, чтобы открыть меню"],
+          "en": ["$PALETTE_MAIN$Pick a mode and join a game.", "", "$PALETTE_VALUE$Right-click to open the menu"],
+          "ua": ["$PALETTE_MAIN$Вибери режим і приєднуйся до гри.", "", "$PALETTE_VALUE$ПКМ, щоб відкрити меню"]
+        }
+      },
+      "GADGETS": {
+        "NAME": {
+          "ru": "$PALETTE_ACCENT$Гаджеты",
+          "en": "$PALETTE_ACCENT$Gadgets",
+          "ua": "$PALETTE_ACCENT$Гаджети"
+        },
+        "LORE": {
+          "ru": ["$PALETTE_MAIN$Спутники, эффекты и другие", "$PALETTE_MAIN$развлечения для хаба.", "", "$PALETTE_VALUE$ПКМ, чтобы открыть гаджеты"],
+          "en": ["$PALETTE_MAIN$Companions, effects and more", "$PALETTE_MAIN$to try in the hub.", "", "$PALETTE_VALUE$Right-click to open gadgets"],
+          "ua": ["$PALETTE_MAIN$Супутники, ефекти й інші", "$PALETTE_MAIN$розваги для хабу.", "", "$PALETTE_VALUE$ПКМ, щоб відкрити гаджети"]
+        }
+      },
+      "UNAVAILABLE": {
+        "ru": "$PALETTE_WARNING$Это меню сейчас недоступно.",
+        "en": "$PALETTE_WARNING$This menu is currently unavailable.",
+        "ua": "$PALETTE_WARNING$Це меню зараз недоступне."
+      }
+    }
+  },
   "LOBBY": {
     "BOSSBAR": {
       "MESSAGES": {
